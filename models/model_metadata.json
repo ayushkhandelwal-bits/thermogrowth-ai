@@ -1,0 +1,62 @@
+{
+  "target": "Won opportunity within 180 days of enquiry",
+  "train_rows": 620,
+  "test_rows": 266,
+  "train_period": [
+    "2025-06-24",
+    "2026-04-07"
+  ],
+  "test_period": [
+    "2026-04-07",
+    "2026-11-23"
+  ],
+  "positive_rate_train": 0.15483870967741936,
+  "positive_rate_test": 0.15037593984962405,
+  "excluded_unmatured": 114,
+  "best_model": "Random Forest",
+  "metrics": [
+    {
+      "model": "Random Forest",
+      "roc_auc": 0.7513,
+      "pr_auc": 0.3076,
+      "precision": 0.3519,
+      "recall": 0.475,
+      "f1": 0.4043,
+      "brier": 0.1657
+    },
+    {
+      "model": "XGBoost",
+      "roc_auc": 0.7115,
+      "pr_auc": 0.342,
+      "precision": 0.3333,
+      "recall": 0.325,
+      "f1": 0.3291,
+      "brier": 0.1423
+    },
+    {
+      "model": "Logistic Regression",
+      "roc_auc": 0.6959,
+      "pr_auc": 0.2797,
+      "precision": 0.2535,
+      "recall": 0.45,
+      "f1": 0.3243,
+      "brier": 0.1821
+    }
+  ],
+  "features": [
+    "industry_name",
+    "vertical",
+    "category",
+    "customer_type",
+    "region",
+    "source_channel",
+    "enquiry_type",
+    "urgency",
+    "purchase_timeline",
+    "company_size_band",
+    "log_value",
+    "prior_orders",
+    "prior_touches",
+    "is_existing_customer"
+  ]
+}

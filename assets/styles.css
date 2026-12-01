@@ -1,0 +1,25 @@
+/* ThermoGrowth AI – restrained enterprise styling */
+.block-container { padding-top: 1.2rem; padding-bottom: 2rem; max-width: 1400px; }
+.tg-banner { background:#FFF7E6; border:1px solid #F5D9A8; color:#7A4E0B; font-size:0.78rem; font-weight:600;
+  letter-spacing:.02em; padding:6px 12px; border-radius:6px; margin-bottom:10px; }
+.tg-title { font-size:1.55rem; font-weight:700; color:#0B1F33; margin:2px 0 0 0; }
+.tg-sub { color:#64748B; font-size:0.92rem; margin-bottom:6px; }
+div[data-testid="stMetric"] { background:#FFFFFF; border-radius:8px; padding:10px 12px; }
+div[data-testid="stMetricLabel"] p { font-size:0.78rem; color:#64748B; font-weight:600; text-transform:uppercase; letter-spacing:.03em; }
+div[data-testid="stMetricValue"] { font-size:1.35rem; color:#0B1F33; }
+.tg-q { background:#F6F8FA; border-left:3px solid #0F766E; border-radius:6px; padding:10px 12px; font-size:0.88rem; color:#1F2937; min-height:110px; }
+.tg-q-h { font-weight:700; color:#0F766E; font-size:0.78rem; text-transform:uppercase; letter-spacing:.04em; margin-bottom:4px; }
+.tg-insight { border-radius:6px; padding:10px 14px; margin:6px 0; font-size:0.9rem; }
+.tg-info { background:#F0F7F6; border:1px solid #CFE5E2; }
+.tg-warn { background:#FFF7E6; border:1px solid #F5D9A8; }
+.tg-tag { display:inline-block; color:white; font-size:0.7rem; font-weight:600; padding:2px 8px; border-radius:10px; margin-right:4px; }
+section[data-testid="stSidebar"] { background:#0B1F33; }
+section[data-testid="stSidebar"] * { color:#E2E8F0; }
+section[data-testid="stSidebar"] [data-baseweb="select"] *, section[data-testid="stSidebar"] input { color:#0B1F33 !important; }
+section[data-testid="stSidebar"] [data-baseweb="tag"] { background:#0F766E !important; }
+section[data-testid="stSidebar"] [data-baseweb="tag"] * { color:#FFFFFF !important; }
+.tg-brand { font-weight:800; font-size:1.15rem; color:#FFFFFF; }
+.tg-brand-sub { font-size:0.75rem; color:#94A3B8; margin-bottom:8px; }
+.tg-card { border:1px solid #E5E9F0; border-radius:8px; padding:14px 16px; background:white; margin-bottom:10px; }
+.tg-card h4 { margin:0 0 6px 0; color:#0B1F33; font-size:1rem; }
+.tg-small { font-size:0.82rem; color:#475569; }

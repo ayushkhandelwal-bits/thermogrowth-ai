@@ -1,0 +1,629 @@
+mapping_id,product_id,industry_id,application,relevance_score,mapping_source,confidence_level
+1,TS-001,IND01,Process temperature measurement,1.0,Simulated relevance; industry served by company per public summary,Medium
+2,TS-001,IND02,Process temperature measurement,0.9,Simulated relevance; industry served by company per public summary,Medium
+3,TS-001,IND03,Process temperature measurement,0.7,Simulated relevance; industry served by company per public summary,Medium
+4,TS-001,IND04,Process temperature measurement,0.7,Simulated relevance; industry served by company per public summary,Medium
+5,TS-001,IND05,Process temperature measurement,0.9,Simulated relevance; industry served by company per public summary,Medium
+6,TS-001,IND06,Process temperature measurement,0.8,Simulated relevance; industry served by company per public summary,Medium
+7,TS-001,IND07,Process temperature measurement,0.5,Simulated relevance; industry served by company per public summary,Medium-Low
+8,TS-001,IND08,Process temperature measurement,0.3,Simulated market-opportunity assumption,Low
+9,TS-001,IND09,Process temperature measurement,0.6,Simulated relevance; industry served by company per public summary,Medium-Low
+10,TS-001,IND10,Process temperature measurement,0.6,Simulated relevance; industry served by company per public summary,Medium-Low
+11,TS-001,IND11,Process temperature measurement,0.3,Simulated relevance; industry served by company per public summary,Low
+12,TS-001,IND12,Process temperature measurement,0.7,Simulated relevance; industry served by company per public summary,Medium
+13,TS-001,IND13,Process temperature measurement,0.5,Simulated relevance; industry served by company per public summary,Medium-Low
+14,TS-001,IND14,Process temperature measurement,0.8,Simulated relevance; industry served by company per public summary,Medium
+15,TS-001,IND15,Process temperature measurement,0.8,Simulated relevance; industry served by company per public summary,Medium
+16,TS-002,IND01,General process and equipment temperature measurement,1.0,Simulated relevance; industry served by company per public summary,Medium
+17,TS-002,IND02,General process and equipment temperature measurement,0.9,Simulated relevance; industry served by company per public summary,Medium
+18,TS-002,IND03,General process and equipment temperature measurement,0.7,Simulated relevance; industry served by company per public summary,Medium
+19,TS-002,IND04,General process and equipment temperature measurement,0.7,Simulated relevance; industry served by company per public summary,Medium
+20,TS-002,IND05,General process and equipment temperature measurement,0.9,Simulated relevance; industry served by company per public summary,Medium
+21,TS-002,IND06,General process and equipment temperature measurement,0.8,Simulated relevance; industry served by company per public summary,Medium
+22,TS-002,IND07,General process and equipment temperature measurement,0.5,Simulated relevance; industry served by company per public summary,Medium-Low
+23,TS-002,IND08,General process and equipment temperature measurement,0.3,Simulated market-opportunity assumption,Low
+24,TS-002,IND09,General process and equipment temperature measurement,0.6,Simulated relevance; industry served by company per public summary,Medium-Low
+25,TS-002,IND10,General process and equipment temperature measurement,0.6,Simulated relevance; industry served by company per public summary,Medium-Low
+26,TS-002,IND11,General process and equipment temperature measurement,0.3,Simulated relevance; industry served by company per public summary,Low
+27,TS-002,IND12,General process and equipment temperature measurement,0.7,Simulated relevance; industry served by company per public summary,Medium
+28,TS-002,IND13,General process and equipment temperature measurement,0.5,Simulated relevance; industry served by company per public summary,Medium-Low
+29,TS-002,IND14,General process and equipment temperature measurement,0.8,Simulated relevance; industry served by company per public summary,Medium
+30,TS-002,IND15,General process and equipment temperature measurement,0.8,Simulated relevance; industry served by company per public summary,Medium
+31,TS-003,IND01,Flue gas / stack temperature,1.0,Simulated relevance; industry served by company per public summary,Medium
+32,TS-003,IND02,Flue gas / stack temperature,0.9,Simulated relevance; industry served by company per public summary,Medium
+33,TS-003,IND03,Flue gas / stack temperature,0.7,Simulated relevance; industry served by company per public summary,Medium
+34,TS-003,IND04,Flue gas / stack temperature,0.7,Simulated relevance; industry served by company per public summary,Medium
+35,TS-003,IND05,Flue gas / stack temperature,0.9,Simulated relevance; industry served by company per public summary,Medium
+36,TS-003,IND06,Flue gas / stack temperature,0.8,Simulated relevance; industry served by company per public summary,Medium
+37,TS-003,IND07,Flue gas / stack temperature,0.5,Simulated relevance; industry served by company per public summary,Medium-Low
+38,TS-003,IND08,Flue gas / stack temperature,0.3,Simulated market-opportunity assumption,Low
+39,TS-003,IND09,Flue gas / stack temperature,0.6,Simulated relevance; industry served by company per public summary,Medium-Low
+40,TS-003,IND10,Flue gas / stack temperature,0.6,Simulated relevance; industry served by company per public summary,Medium-Low
+41,TS-003,IND11,Flue gas / stack temperature,0.3,Simulated relevance; industry served by company per public summary,Low
+42,TS-003,IND12,Flue gas / stack temperature,0.7,Simulated relevance; industry served by company per public summary,Medium
+43,TS-003,IND13,Flue gas / stack temperature,0.5,Simulated relevance; industry served by company per public summary,Medium-Low
+44,TS-003,IND14,Flue gas / stack temperature,0.8,Simulated relevance; industry served by company per public summary,Medium
+45,TS-003,IND15,Flue gas / stack temperature,0.8,Simulated relevance; industry served by company per public summary,Medium
+46,TS-004,IND01,Pellet plant temperature monitoring,1.0,Simulated relevance; industry served by company per public summary,Medium
+47,TS-004,IND02,Pellet plant temperature monitoring,0.9,Simulated relevance; industry served by company per public summary,Medium
+48,TS-004,IND03,Pellet plant temperature monitoring,0.7,Simulated relevance; industry served by company per public summary,Medium
+49,TS-004,IND04,Pellet plant temperature monitoring,0.7,Simulated relevance; industry served by company per public summary,Medium
+50,TS-004,IND05,Pellet plant temperature monitoring,0.9,Simulated relevance; industry served by company per public summary,Medium
+51,TS-004,IND06,Pellet plant temperature monitoring,0.8,Simulated relevance; industry served by company per public summary,Medium
+52,TS-004,IND07,Pellet plant temperature monitoring,0.5,Simulated relevance; industry served by company per public summary,Medium-Low
+53,TS-004,IND08,Pellet plant temperature monitoring,0.3,Simulated market-opportunity assumption,Low
+54,TS-004,IND09,Pellet plant temperature monitoring,0.6,Simulated relevance; industry served by company per public summary,Medium-Low
+55,TS-004,IND10,Pellet plant temperature monitoring,0.6,Simulated relevance; industry served by company per public summary,Medium-Low
+56,TS-004,IND11,Pellet plant temperature monitoring,0.3,Simulated relevance; industry served by company per public summary,Low
+57,TS-004,IND12,Pellet plant temperature monitoring,0.7,Simulated relevance; industry served by company per public summary,Medium
+58,TS-004,IND13,Pellet plant temperature monitoring,0.5,Simulated relevance; industry served by company per public summary,Medium-Low
+59,TS-004,IND14,Pellet plant temperature monitoring,0.8,Simulated relevance; industry served by company per public summary,Medium
+60,TS-004,IND15,Pellet plant temperature monitoring,0.8,Simulated relevance; industry served by company per public summary,Medium
+61,TS-005,IND01,Winding / slot temperature measurement,0.4,Simulated relevance; industry served by company per public summary,Medium-Low
+62,TS-005,IND02,Winding / slot temperature measurement,0.3,Simulated relevance; industry served by company per public summary,Low
+63,TS-005,IND03,Winding / slot temperature measurement,0.3,Simulated relevance; industry served by company per public summary,Low
+64,TS-005,IND04,Winding / slot temperature measurement,0.7,Simulated relevance; industry served by company per public summary,Medium
+65,TS-005,IND05,Winding / slot temperature measurement,0.8,Simulated relevance; industry served by company per public summary,Medium
+66,TS-005,IND06,Winding / slot temperature measurement,0.9,Simulated relevance; industry served by company per public summary,Medium
+67,TS-005,IND07,Winding / slot temperature measurement,0.4,Simulated relevance; industry served by company per public summary,Medium-Low
+68,TS-005,IND08,Winding / slot temperature measurement,0.9,Simulated market-opportunity assumption,Medium
+69,TS-005,IND09,Winding / slot temperature measurement,0.4,Simulated relevance; industry served by company per public summary,Medium-Low
+70,TS-005,IND10,Winding / slot temperature measurement,0.5,Simulated relevance; industry served by company per public summary,Medium-Low
+71,TS-005,IND11,Winding / slot temperature measurement,0.7,Simulated relevance; industry served by company per public summary,Medium
+72,TS-005,IND12,Winding / slot temperature measurement,0.8,Simulated relevance; industry served by company per public summary,Medium
+73,TS-005,IND13,Winding / slot temperature measurement,0.5,Simulated relevance; industry served by company per public summary,Medium-Low
+74,TS-005,IND14,Winding / slot temperature measurement,0.7,Simulated relevance; industry served by company per public summary,Medium
+75,TS-005,IND15,Winding / slot temperature measurement,0.7,Simulated relevance; industry served by company per public summary,Medium
+76,TS-006,IND01,Process temperature measurement,0.4,Simulated relevance; industry served by company per public summary,Medium-Low
+77,TS-006,IND02,Process temperature measurement,0.3,Simulated relevance; industry served by company per public summary,Low
+78,TS-006,IND03,Process temperature measurement,0.3,Simulated relevance; industry served by company per public summary,Low
+79,TS-006,IND04,Process temperature measurement,0.7,Simulated relevance; industry served by company per public summary,Medium
+80,TS-006,IND05,Process temperature measurement,0.8,Simulated relevance; industry served by company per public summary,Medium
+81,TS-006,IND06,Process temperature measurement,0.9,Simulated relevance; industry served by company per public summary,Medium
+82,TS-006,IND07,Process temperature measurement,0.4,Simulated relevance; industry served by company per public summary,Medium-Low
+83,TS-006,IND08,Process temperature measurement,0.9,Simulated market-opportunity assumption,Medium
+84,TS-006,IND09,Process temperature measurement,0.4,Simulated relevance; industry served by company per public summary,Medium-Low
+85,TS-006,IND10,Process temperature measurement,0.5,Simulated relevance; industry served by company per public summary,Medium-Low
+86,TS-006,IND11,Process temperature measurement,0.7,Simulated relevance; industry served by company per public summary,Medium
+87,TS-006,IND12,Process temperature measurement,0.8,Simulated relevance; industry served by company per public summary,Medium
+88,TS-006,IND13,Process temperature measurement,0.5,Simulated relevance; industry served by company per public summary,Medium-Low
+89,TS-006,IND14,Process temperature measurement,0.7,Simulated relevance; industry served by company per public summary,Medium
+90,TS-006,IND15,Process temperature measurement,0.7,Simulated relevance; industry served by company per public summary,Medium
+91,TS-007,IND01,Molten aluminium / metal temperature,0.8,Simulated relevance; industry served by company per public summary,Medium
+92,TS-007,IND02,Molten aluminium / metal temperature,0.4,Simulated relevance; industry served by company per public summary,Medium-Low
+93,TS-007,IND03,Molten aluminium / metal temperature,0.4,Simulated relevance; industry served by company per public summary,Medium-Low
+94,TS-007,IND04,Molten aluminium / metal temperature,0.9,Simulated relevance; industry served by company per public summary,Medium
+95,TS-007,IND05,Molten aluminium / metal temperature,0.9,Simulated relevance; industry served by company per public summary,Medium
+96,TS-007,IND06,Molten aluminium / metal temperature,0.7,Simulated relevance; industry served by company per public summary,Medium
+97,TS-007,IND07,Molten aluminium / metal temperature,0.2,Simulated relevance; industry served by company per public summary,Low
+98,TS-007,IND08,Molten aluminium / metal temperature,0.4,Simulated market-opportunity assumption,Medium-Low
+99,TS-007,IND09,Molten aluminium / metal temperature,0.2,Simulated relevance; industry served by company per public summary,Low
+100,TS-007,IND10,Molten aluminium / metal temperature,0.3,Simulated relevance; industry served by company per public summary,Low
+101,TS-007,IND11,Molten aluminium / metal temperature,0.2,Simulated relevance; industry served by company per public summary,Low
+102,TS-007,IND12,Molten aluminium / metal temperature,0.8,Simulated relevance; industry served by company per public summary,Medium
+103,TS-007,IND13,Molten aluminium / metal temperature,0.3,Simulated relevance; industry served by company per public summary,Low
+104,TS-007,IND14,Molten aluminium / metal temperature,0.8,Simulated relevance; industry served by company per public summary,Medium
+105,TS-007,IND15,Molten aluminium / metal temperature,0.4,Simulated relevance; industry served by company per public summary,Medium-Low
+106,TS-008,IND01,Non-contact temperature measurement,0.9,Simulated relevance; industry served by company per public summary,Medium
+107,TS-008,IND02,Non-contact temperature measurement,0.9,Simulated relevance; industry served by company per public summary,Medium
+108,TS-008,IND03,Non-contact temperature measurement,0.9,Simulated relevance; industry served by company per public summary,Medium
+109,TS-008,IND04,Non-contact temperature measurement,0.3,Simulated relevance; industry served by company per public summary,Low
+110,TS-008,IND05,Non-contact temperature measurement,0.4,Simulated relevance; industry served by company per public summary,Medium-Low
+111,TS-008,IND06,Non-contact temperature measurement,0.5,Simulated relevance; industry served by company per public summary,Medium-Low
+112,TS-008,IND07,Non-contact temperature measurement,0.4,Simulated relevance; industry served by company per public summary,Medium-Low
+113,TS-008,IND08,Non-contact temperature measurement,0.1,Simulated market-opportunity assumption,Low
+114,TS-008,IND09,Non-contact temperature measurement,0.4,Simulated relevance; industry served by company per public summary,Medium-Low
+115,TS-008,IND10,Non-contact temperature measurement,0.3,Simulated relevance; industry served by company per public summary,Low
+116,TS-008,IND11,Non-contact temperature measurement,0.2,Simulated relevance; industry served by company per public summary,Low
+117,TS-008,IND12,Non-contact temperature measurement,0.3,Simulated relevance; industry served by company per public summary,Low
+118,TS-008,IND13,Non-contact temperature measurement,0.4,Simulated relevance; industry served by company per public summary,Medium-Low
+119,TS-008,IND14,Non-contact temperature measurement,0.4,Simulated relevance; industry served by company per public summary,Medium-Low
+120,TS-008,IND15,Non-contact temperature measurement,0.4,Simulated relevance; industry served by company per public summary,Medium-Low
+121,TS-009,IND01,Online thermal imaging / monitoring,0.8,Simulated relevance; industry served by company per public summary,Medium
+122,TS-009,IND02,Online thermal imaging / monitoring,0.8,Simulated relevance; industry served by company per public summary,Medium
+123,TS-009,IND03,Online thermal imaging / monitoring,0.9,Simulated relevance; industry served by company per public summary,Medium
+124,TS-009,IND04,Online thermal imaging / monitoring,0.5,Simulated relevance; industry served by company per public summary,Medium-Low
+125,TS-009,IND05,Online thermal imaging / monitoring,0.6,Simulated relevance; industry served by company per public summary,Medium-Low
+126,TS-009,IND06,Online thermal imaging / monitoring,0.7,Simulated relevance; industry served by company per public summary,Medium
+127,TS-009,IND07,Online thermal imaging / monitoring,0.4,Simulated relevance; industry served by company per public summary,Medium-Low
+128,TS-009,IND08,Online thermal imaging / monitoring,0.2,Simulated market-opportunity assumption,Low
+129,TS-009,IND09,Online thermal imaging / monitoring,0.4,Simulated relevance; industry served by company per public summary,Medium-Low
+130,TS-009,IND10,Online thermal imaging / monitoring,0.5,Simulated relevance; industry served by company per public summary,Medium-Low
+131,TS-009,IND11,Online thermal imaging / monitoring,0.5,Simulated relevance; industry served by company per public summary,Medium-Low
+132,TS-009,IND12,Online thermal imaging / monitoring,0.4,Simulated relevance; industry served by company per public summary,Medium-Low
+133,TS-009,IND13,Online thermal imaging / monitoring,0.4,Simulated relevance; industry served by company per public summary,Medium-Low
+134,TS-009,IND14,Online thermal imaging / monitoring,0.4,Simulated relevance; industry served by company per public summary,Medium-Low
+135,TS-009,IND15,Online thermal imaging / monitoring,0.3,Simulated relevance; industry served by company per public summary,Low
+136,TS-010,IND01,Thermal + visual process monitoring,0.8,Simulated relevance; industry served by company per public summary,Medium
+137,TS-010,IND02,Thermal + visual process monitoring,0.8,Simulated relevance; industry served by company per public summary,Medium
+138,TS-010,IND03,Thermal + visual process monitoring,0.9,Simulated relevance; industry served by company per public summary,Medium
+139,TS-010,IND04,Thermal + visual process monitoring,0.5,Simulated relevance; industry served by company per public summary,Medium-Low
+140,TS-010,IND05,Thermal + visual process monitoring,0.6,Simulated relevance; industry served by company per public summary,Medium-Low
+141,TS-010,IND06,Thermal + visual process monitoring,0.7,Simulated relevance; industry served by company per public summary,Medium
+142,TS-010,IND07,Thermal + visual process monitoring,0.4,Simulated relevance; industry served by company per public summary,Medium-Low
+143,TS-010,IND08,Thermal + visual process monitoring,0.2,Simulated market-opportunity assumption,Low
+144,TS-010,IND09,Thermal + visual process monitoring,0.4,Simulated relevance; industry served by company per public summary,Medium-Low
+145,TS-010,IND10,Thermal + visual process monitoring,0.5,Simulated relevance; industry served by company per public summary,Medium-Low
+146,TS-010,IND11,Thermal + visual process monitoring,0.5,Simulated relevance; industry served by company per public summary,Medium-Low
+147,TS-010,IND12,Thermal + visual process monitoring,0.4,Simulated relevance; industry served by company per public summary,Medium-Low
+148,TS-010,IND13,Thermal + visual process monitoring,0.4,Simulated relevance; industry served by company per public summary,Medium-Low
+149,TS-010,IND14,Thermal + visual process monitoring,0.4,Simulated relevance; industry served by company per public summary,Medium-Low
+150,TS-010,IND15,Thermal + visual process monitoring,0.3,Simulated relevance; industry served by company per public summary,Low
+151,TS-011,IND01,Not verified,0.8,Simulated relevance; industry served by company per public summary,Medium
+152,TS-011,IND02,Not verified,0.8,Simulated relevance; industry served by company per public summary,Medium
+153,TS-011,IND03,Not verified,0.9,Simulated relevance; industry served by company per public summary,Medium
+154,TS-011,IND04,Not verified,0.5,Simulated relevance; industry served by company per public summary,Medium-Low
+155,TS-011,IND05,Not verified,0.6,Simulated relevance; industry served by company per public summary,Medium-Low
+156,TS-011,IND06,Not verified,0.7,Simulated relevance; industry served by company per public summary,Medium
+157,TS-011,IND07,Not verified,0.4,Simulated relevance; industry served by company per public summary,Medium-Low
+158,TS-011,IND08,Not verified,0.2,Simulated market-opportunity assumption,Low
+159,TS-011,IND09,Not verified,0.4,Simulated relevance; industry served by company per public summary,Medium-Low
+160,TS-011,IND10,Not verified,0.5,Simulated relevance; industry served by company per public summary,Medium-Low
+161,TS-011,IND11,Not verified,0.5,Simulated relevance; industry served by company per public summary,Medium-Low
+162,TS-011,IND12,Not verified,0.4,Simulated relevance; industry served by company per public summary,Medium-Low
+163,TS-011,IND13,Not verified,0.4,Simulated relevance; industry served by company per public summary,Medium-Low
+164,TS-011,IND14,Not verified,0.4,Simulated relevance; industry served by company per public summary,Medium-Low
+165,TS-011,IND15,Not verified,0.3,Simulated relevance; industry served by company per public summary,Low
+166,TS-012,IND01,Furnace interior monitoring,0.8,Simulated relevance; industry served by company per public summary,Medium
+167,TS-012,IND02,Furnace interior monitoring,0.9,Simulated relevance; industry served by company per public summary,Medium
+168,TS-012,IND03,Furnace interior monitoring,0.6,Simulated relevance; industry served by company per public summary,Medium-Low
+169,TS-012,IND04,Furnace interior monitoring,0.2,Simulated relevance; industry served by company per public summary,Low
+170,TS-012,IND05,Furnace interior monitoring,0.6,Simulated relevance; industry served by company per public summary,Medium-Low
+171,TS-012,IND06,Furnace interior monitoring,0.7,Simulated relevance; industry served by company per public summary,Medium
+172,TS-012,IND07,Furnace interior monitoring,0.2,Simulated relevance; industry served by company per public summary,Low
+173,TS-012,IND09,Furnace interior monitoring,0.1,Simulated relevance; industry served by company per public summary,Low
+174,TS-012,IND10,Furnace interior monitoring,0.1,Simulated relevance; industry served by company per public summary,Low
+175,TS-012,IND11,Furnace interior monitoring,0.1,Simulated relevance; industry served by company per public summary,Low
+176,TS-012,IND12,Furnace interior monitoring,0.3,Simulated relevance; industry served by company per public summary,Low
+177,TS-012,IND13,Furnace interior monitoring,0.2,Simulated relevance; industry served by company per public summary,Low
+178,TS-012,IND14,Furnace interior monitoring,0.3,Simulated relevance; industry served by company per public summary,Low
+179,TS-012,IND15,Furnace interior monitoring,0.3,Simulated relevance; industry served by company per public summary,Low
+180,TS-013,IND01,Local temperature indication,0.4,Simulated relevance; industry served by company per public summary,Medium-Low
+181,TS-013,IND02,Local temperature indication,0.3,Simulated relevance; industry served by company per public summary,Low
+182,TS-013,IND03,Local temperature indication,0.4,Simulated relevance; industry served by company per public summary,Medium-Low
+183,TS-013,IND04,Local temperature indication,0.7,Simulated relevance; industry served by company per public summary,Medium
+184,TS-013,IND05,Local temperature indication,0.7,Simulated relevance; industry served by company per public summary,Medium
+185,TS-013,IND06,Local temperature indication,0.6,Simulated relevance; industry served by company per public summary,Medium-Low
+186,TS-013,IND07,Local temperature indication,0.3,Simulated relevance; industry served by company per public summary,Low
+187,TS-013,IND08,Local temperature indication,0.6,Simulated market-opportunity assumption,Medium-Low
+188,TS-013,IND09,Local temperature indication,0.2,Simulated relevance; industry served by company per public summary,Low
+189,TS-013,IND10,Local temperature indication,0.3,Simulated relevance; industry served by company per public summary,Low
+190,TS-013,IND11,Local temperature indication,0.3,Simulated relevance; industry served by company per public summary,Low
+191,TS-013,IND12,Local temperature indication,0.8,Simulated relevance; industry served by company per public summary,Medium
+192,TS-013,IND13,Local temperature indication,0.6,Simulated relevance; industry served by company per public summary,Medium-Low
+193,TS-013,IND14,Local temperature indication,0.7,Simulated relevance; industry served by company per public summary,Medium
+194,TS-013,IND15,Local temperature indication,0.5,Simulated relevance; industry served by company per public summary,Medium-Low
+195,TS-014,IND01,Local / remote temperature indication,0.4,Simulated relevance; industry served by company per public summary,Medium-Low
+196,TS-014,IND02,Local / remote temperature indication,0.3,Simulated relevance; industry served by company per public summary,Low
+197,TS-014,IND03,Local / remote temperature indication,0.4,Simulated relevance; industry served by company per public summary,Medium-Low
+198,TS-014,IND04,Local / remote temperature indication,0.7,Simulated relevance; industry served by company per public summary,Medium
+199,TS-014,IND05,Local / remote temperature indication,0.7,Simulated relevance; industry served by company per public summary,Medium
+200,TS-014,IND06,Local / remote temperature indication,0.6,Simulated relevance; industry served by company per public summary,Medium-Low
+201,TS-014,IND07,Local / remote temperature indication,0.3,Simulated relevance; industry served by company per public summary,Low
+202,TS-014,IND08,Local / remote temperature indication,0.6,Simulated market-opportunity assumption,Medium-Low
+203,TS-014,IND09,Local / remote temperature indication,0.2,Simulated relevance; industry served by company per public summary,Low
+204,TS-014,IND10,Local / remote temperature indication,0.3,Simulated relevance; industry served by company per public summary,Low
+205,TS-014,IND11,Local / remote temperature indication,0.3,Simulated relevance; industry served by company per public summary,Low
+206,TS-014,IND12,Local / remote temperature indication,0.8,Simulated relevance; industry served by company per public summary,Medium
+207,TS-014,IND13,Local / remote temperature indication,0.6,Simulated relevance; industry served by company per public summary,Medium-Low
+208,TS-014,IND14,Local / remote temperature indication,0.7,Simulated relevance; industry served by company per public summary,Medium
+209,TS-014,IND15,Local / remote temperature indication,0.5,Simulated relevance; industry served by company per public summary,Medium-Low
+210,TS-015,IND01,Temperature sensor calibration,0.5,Simulated relevance; industry served by company per public summary,Medium-Low
+211,TS-015,IND02,Temperature sensor calibration,0.4,Simulated relevance; industry served by company per public summary,Medium-Low
+212,TS-015,IND03,Temperature sensor calibration,0.3,Simulated relevance; industry served by company per public summary,Low
+213,TS-015,IND04,Temperature sensor calibration,0.4,Simulated relevance; industry served by company per public summary,Medium-Low
+214,TS-015,IND05,Temperature sensor calibration,0.5,Simulated relevance; industry served by company per public summary,Medium-Low
+215,TS-015,IND06,Temperature sensor calibration,0.6,Simulated relevance; industry served by company per public summary,Medium-Low
+216,TS-015,IND07,Temperature sensor calibration,0.5,Simulated relevance; industry served by company per public summary,Medium-Low
+217,TS-015,IND08,Temperature sensor calibration,0.9,Simulated market-opportunity assumption,Medium
+218,TS-015,IND09,Temperature sensor calibration,0.7,Simulated relevance; industry served by company per public summary,Medium
+219,TS-015,IND10,Temperature sensor calibration,0.7,Simulated relevance; industry served by company per public summary,Medium
+220,TS-015,IND11,Temperature sensor calibration,0.3,Simulated relevance; industry served by company per public summary,Low
+221,TS-015,IND12,Temperature sensor calibration,0.5,Simulated relevance; industry served by company per public summary,Medium-Low
+222,TS-015,IND13,Temperature sensor calibration,0.4,Simulated relevance; industry served by company per public summary,Medium-Low
+223,TS-015,IND14,Temperature sensor calibration,0.2,Simulated relevance; industry served by company per public summary,Low
+224,TS-015,IND15,Temperature sensor calibration,0.5,Simulated relevance; industry served by company per public summary,Medium-Low
+225,TS-016,IND01,Infrared instrument calibration,0.5,Simulated relevance; industry served by company per public summary,Medium-Low
+226,TS-016,IND02,Infrared instrument calibration,0.4,Simulated relevance; industry served by company per public summary,Medium-Low
+227,TS-016,IND03,Infrared instrument calibration,0.3,Simulated relevance; industry served by company per public summary,Low
+228,TS-016,IND04,Infrared instrument calibration,0.4,Simulated relevance; industry served by company per public summary,Medium-Low
+229,TS-016,IND05,Infrared instrument calibration,0.5,Simulated relevance; industry served by company per public summary,Medium-Low
+230,TS-016,IND06,Infrared instrument calibration,0.6,Simulated relevance; industry served by company per public summary,Medium-Low
+231,TS-016,IND07,Infrared instrument calibration,0.5,Simulated relevance; industry served by company per public summary,Medium-Low
+232,TS-016,IND08,Infrared instrument calibration,0.9,Simulated market-opportunity assumption,Medium
+233,TS-016,IND09,Infrared instrument calibration,0.7,Simulated relevance; industry served by company per public summary,Medium
+234,TS-016,IND10,Infrared instrument calibration,0.7,Simulated relevance; industry served by company per public summary,Medium
+235,TS-016,IND11,Infrared instrument calibration,0.3,Simulated relevance; industry served by company per public summary,Low
+236,TS-016,IND12,Infrared instrument calibration,0.5,Simulated relevance; industry served by company per public summary,Medium-Low
+237,TS-016,IND13,Infrared instrument calibration,0.4,Simulated relevance; industry served by company per public summary,Medium-Low
+238,TS-016,IND14,Infrared instrument calibration,0.2,Simulated relevance; industry served by company per public summary,Low
+239,TS-016,IND15,Infrared instrument calibration,0.5,Simulated relevance; industry served by company per public summary,Medium-Low
+240,TS-017,IND01,Reference measurement / calibration,0.5,Simulated relevance; industry served by company per public summary,Medium-Low
+241,TS-017,IND02,Reference measurement / calibration,0.4,Simulated relevance; industry served by company per public summary,Medium-Low
+242,TS-017,IND03,Reference measurement / calibration,0.3,Simulated relevance; industry served by company per public summary,Low
+243,TS-017,IND04,Reference measurement / calibration,0.4,Simulated relevance; industry served by company per public summary,Medium-Low
+244,TS-017,IND05,Reference measurement / calibration,0.5,Simulated relevance; industry served by company per public summary,Medium-Low
+245,TS-017,IND06,Reference measurement / calibration,0.6,Simulated relevance; industry served by company per public summary,Medium-Low
+246,TS-017,IND07,Reference measurement / calibration,0.5,Simulated relevance; industry served by company per public summary,Medium-Low
+247,TS-017,IND08,Reference measurement / calibration,0.9,Simulated market-opportunity assumption,Medium
+248,TS-017,IND09,Reference measurement / calibration,0.7,Simulated relevance; industry served by company per public summary,Medium
+249,TS-017,IND10,Reference measurement / calibration,0.7,Simulated relevance; industry served by company per public summary,Medium
+250,TS-017,IND11,Reference measurement / calibration,0.3,Simulated relevance; industry served by company per public summary,Low
+251,TS-017,IND12,Reference measurement / calibration,0.5,Simulated relevance; industry served by company per public summary,Medium-Low
+252,TS-017,IND13,Reference measurement / calibration,0.4,Simulated relevance; industry served by company per public summary,Medium-Low
+253,TS-017,IND14,Reference measurement / calibration,0.2,Simulated relevance; industry served by company per public summary,Low
+254,TS-017,IND15,Reference measurement / calibration,0.5,Simulated relevance; industry served by company per public summary,Medium-Low
+255,TS-018,IND01,Transformer / switchgear hotspot monitoring,0.3,Simulated relevance; industry served by company per public summary,Low
+256,TS-018,IND02,Transformer / switchgear hotspot monitoring,0.2,Simulated relevance; industry served by company per public summary,Low
+257,TS-018,IND03,Transformer / switchgear hotspot monitoring,0.1,Simulated relevance; industry served by company per public summary,Low
+258,TS-018,IND04,Transformer / switchgear hotspot monitoring,0.3,Simulated relevance; industry served by company per public summary,Low
+259,TS-018,IND05,Transformer / switchgear hotspot monitoring,0.3,Simulated relevance; industry served by company per public summary,Low
+260,TS-018,IND06,Transformer / switchgear hotspot monitoring,0.9,Simulated relevance; industry served by company per public summary,Medium
+261,TS-018,IND07,Transformer / switchgear hotspot monitoring,0.2,Simulated relevance; industry served by company per public summary,Low
+262,TS-018,IND08,Transformer / switchgear hotspot monitoring,0.1,Simulated market-opportunity assumption,Low
+263,TS-018,IND09,Transformer / switchgear hotspot monitoring,0.7,Simulated relevance; industry served by company per public summary,Medium
+264,TS-018,IND10,Transformer / switchgear hotspot monitoring,0.7,Simulated relevance; industry served by company per public summary,Medium
+265,TS-018,IND11,Transformer / switchgear hotspot monitoring,0.8,Simulated relevance; industry served by company per public summary,Medium
+266,TS-018,IND12,Transformer / switchgear hotspot monitoring,0.2,Simulated relevance; industry served by company per public summary,Low
+267,TS-018,IND13,Transformer / switchgear hotspot monitoring,0.2,Simulated relevance; industry served by company per public summary,Low
+268,TS-018,IND14,Transformer / switchgear hotspot monitoring,0.3,Simulated relevance; industry served by company per public summary,Low
+269,TS-018,IND15,Transformer / switchgear hotspot monitoring,0.4,Simulated relevance; industry served by company per public summary,Medium-Low
+270,TS-019,IND01,Heat flux measurement,0.3,Simulated relevance; industry served by company per public summary,Low
+271,TS-019,IND02,Heat flux measurement,0.2,Simulated relevance; industry served by company per public summary,Low
+272,TS-019,IND03,Heat flux measurement,0.1,Simulated relevance; industry served by company per public summary,Low
+273,TS-019,IND04,Heat flux measurement,0.3,Simulated relevance; industry served by company per public summary,Low
+274,TS-019,IND05,Heat flux measurement,0.3,Simulated relevance; industry served by company per public summary,Low
+275,TS-019,IND06,Heat flux measurement,0.9,Simulated relevance; industry served by company per public summary,Medium
+276,TS-019,IND07,Heat flux measurement,0.2,Simulated relevance; industry served by company per public summary,Low
+277,TS-019,IND08,Heat flux measurement,0.1,Simulated market-opportunity assumption,Low
+278,TS-019,IND09,Heat flux measurement,0.7,Simulated relevance; industry served by company per public summary,Medium
+279,TS-019,IND10,Heat flux measurement,0.7,Simulated relevance; industry served by company per public summary,Medium
+280,TS-019,IND11,Heat flux measurement,0.8,Simulated relevance; industry served by company per public summary,Medium
+281,TS-019,IND12,Heat flux measurement,0.2,Simulated relevance; industry served by company per public summary,Low
+282,TS-019,IND13,Heat flux measurement,0.2,Simulated relevance; industry served by company per public summary,Low
+283,TS-019,IND14,Heat flux measurement,0.3,Simulated relevance; industry served by company per public summary,Low
+284,TS-019,IND15,Heat flux measurement,0.4,Simulated relevance; industry served by company per public summary,Medium-Low
+285,TS-020,IND01,Signal conditioning / transmission,0.5,Simulated relevance; industry served by company per public summary,Medium-Low
+286,TS-020,IND02,Signal conditioning / transmission,0.4,Simulated relevance; industry served by company per public summary,Medium-Low
+287,TS-020,IND03,Signal conditioning / transmission,0.4,Simulated relevance; industry served by company per public summary,Medium-Low
+288,TS-020,IND04,Signal conditioning / transmission,0.8,Simulated relevance; industry served by company per public summary,Medium
+289,TS-020,IND05,Signal conditioning / transmission,0.8,Simulated relevance; industry served by company per public summary,Medium
+290,TS-020,IND06,Signal conditioning / transmission,0.7,Simulated relevance; industry served by company per public summary,Medium
+291,TS-020,IND07,Signal conditioning / transmission,0.3,Simulated relevance; industry served by company per public summary,Low
+292,TS-020,IND08,Signal conditioning / transmission,0.6,Simulated market-opportunity assumption,Medium-Low
+293,TS-020,IND09,Signal conditioning / transmission,0.3,Simulated relevance; industry served by company per public summary,Low
+294,TS-020,IND10,Signal conditioning / transmission,0.4,Simulated relevance; industry served by company per public summary,Medium-Low
+295,TS-020,IND11,Signal conditioning / transmission,0.4,Simulated relevance; industry served by company per public summary,Medium-Low
+296,TS-020,IND12,Signal conditioning / transmission,0.8,Simulated relevance; industry served by company per public summary,Medium
+297,TS-020,IND13,Signal conditioning / transmission,0.4,Simulated relevance; industry served by company per public summary,Medium-Low
+298,TS-020,IND14,Signal conditioning / transmission,0.8,Simulated relevance; industry served by company per public summary,Medium
+299,TS-020,IND15,Signal conditioning / transmission,0.6,Simulated relevance; industry served by company per public summary,Medium-Low
+300,EH-001,IND01,Liquid heating,0.3,Simulated relevance; industry served by company per public summary,Low
+301,EH-001,IND02,Liquid heating,0.2,Simulated relevance; industry served by company per public summary,Low
+302,EH-001,IND03,Liquid heating,0.1,Simulated relevance; industry served by company per public summary,Low
+303,EH-001,IND04,Liquid heating,0.9,Simulated relevance; industry served by company per public summary,Medium
+304,EH-001,IND05,Liquid heating,0.9,Simulated relevance; industry served by company per public summary,Medium
+305,EH-001,IND06,Liquid heating,0.5,Simulated relevance; industry served by company per public summary,Medium-Low
+306,EH-001,IND07,Liquid heating,0.3,Simulated relevance; industry served by company per public summary,Low
+307,EH-001,IND08,Liquid heating,0.6,Simulated market-opportunity assumption,Medium-Low
+308,EH-001,IND09,Liquid heating,0.2,Simulated relevance; industry served by company per public summary,Low
+309,EH-001,IND10,Liquid heating,0.3,Simulated relevance; industry served by company per public summary,Low
+310,EH-001,IND11,Liquid heating,0.4,Simulated relevance; industry served by company per public summary,Medium-Low
+311,EH-001,IND12,Liquid heating,0.9,Simulated relevance; industry served by company per public summary,Medium
+312,EH-001,IND13,Liquid heating,0.5,Simulated relevance; industry served by company per public summary,Medium-Low
+313,EH-001,IND14,Liquid heating,0.8,Simulated relevance; industry served by company per public summary,Medium
+314,EH-001,IND15,Liquid heating,0.6,Simulated relevance; industry served by company per public summary,Medium-Low
+315,EH-002,IND01,Process fluid / gas heating,0.3,Simulated relevance; industry served by company per public summary,Low
+316,EH-002,IND02,Process fluid / gas heating,0.2,Simulated relevance; industry served by company per public summary,Low
+317,EH-002,IND03,Process fluid / gas heating,0.1,Simulated relevance; industry served by company per public summary,Low
+318,EH-002,IND04,Process fluid / gas heating,0.9,Simulated relevance; industry served by company per public summary,Medium
+319,EH-002,IND05,Process fluid / gas heating,0.9,Simulated relevance; industry served by company per public summary,Medium
+320,EH-002,IND06,Process fluid / gas heating,0.5,Simulated relevance; industry served by company per public summary,Medium-Low
+321,EH-002,IND07,Process fluid / gas heating,0.3,Simulated relevance; industry served by company per public summary,Low
+322,EH-002,IND08,Process fluid / gas heating,0.6,Simulated market-opportunity assumption,Medium-Low
+323,EH-002,IND09,Process fluid / gas heating,0.2,Simulated relevance; industry served by company per public summary,Low
+324,EH-002,IND10,Process fluid / gas heating,0.3,Simulated relevance; industry served by company per public summary,Low
+325,EH-002,IND11,Process fluid / gas heating,0.4,Simulated relevance; industry served by company per public summary,Medium-Low
+326,EH-002,IND12,Process fluid / gas heating,0.9,Simulated relevance; industry served by company per public summary,Medium
+327,EH-002,IND13,Process fluid / gas heating,0.5,Simulated relevance; industry served by company per public summary,Medium-Low
+328,EH-002,IND14,Process fluid / gas heating,0.8,Simulated relevance; industry served by company per public summary,Medium
+329,EH-002,IND15,Process fluid / gas heating,0.6,Simulated relevance; industry served by company per public summary,Medium-Low
+330,EH-003,IND01,Packaged process heating,0.3,Simulated relevance; industry served by company per public summary,Low
+331,EH-003,IND02,Packaged process heating,0.2,Simulated relevance; industry served by company per public summary,Low
+332,EH-003,IND03,Packaged process heating,0.1,Simulated relevance; industry served by company per public summary,Low
+333,EH-003,IND04,Packaged process heating,0.9,Simulated relevance; industry served by company per public summary,Medium
+334,EH-003,IND05,Packaged process heating,0.9,Simulated relevance; industry served by company per public summary,Medium
+335,EH-003,IND06,Packaged process heating,0.5,Simulated relevance; industry served by company per public summary,Medium-Low
+336,EH-003,IND07,Packaged process heating,0.3,Simulated relevance; industry served by company per public summary,Low
+337,EH-003,IND08,Packaged process heating,0.6,Simulated market-opportunity assumption,Medium-Low
+338,EH-003,IND09,Packaged process heating,0.2,Simulated relevance; industry served by company per public summary,Low
+339,EH-003,IND10,Packaged process heating,0.3,Simulated relevance; industry served by company per public summary,Low
+340,EH-003,IND11,Packaged process heating,0.4,Simulated relevance; industry served by company per public summary,Medium-Low
+341,EH-003,IND12,Packaged process heating,0.9,Simulated relevance; industry served by company per public summary,Medium
+342,EH-003,IND13,Packaged process heating,0.5,Simulated relevance; industry served by company per public summary,Medium-Low
+343,EH-003,IND14,Packaged process heating,0.8,Simulated relevance; industry served by company per public summary,Medium
+344,EH-003,IND15,Packaged process heating,0.6,Simulated relevance; industry served by company per public summary,Medium-Low
+345,EH-004,IND01,Die / mould / component heating,0.2,Simulated relevance; industry served by company per public summary,Low
+346,EH-004,IND02,Die / mould / component heating,0.3,Simulated relevance; industry served by company per public summary,Low
+347,EH-004,IND03,Die / mould / component heating,0.1,Simulated relevance; industry served by company per public summary,Low
+348,EH-004,IND04,Die / mould / component heating,0.2,Simulated relevance; industry served by company per public summary,Low
+349,EH-004,IND05,Die / mould / component heating,0.3,Simulated relevance; industry served by company per public summary,Low
+350,EH-004,IND06,Die / mould / component heating,0.2,Simulated relevance; industry served by company per public summary,Low
+351,EH-004,IND07,Die / mould / component heating,0.8,Simulated relevance; industry served by company per public summary,Medium
+352,EH-004,IND08,Die / mould / component heating,0.4,Simulated market-opportunity assumption,Medium-Low
+353,EH-004,IND09,Die / mould / component heating,0.3,Simulated relevance; industry served by company per public summary,Low
+354,EH-004,IND10,Die / mould / component heating,0.2,Simulated relevance; industry served by company per public summary,Low
+355,EH-004,IND11,Die / mould / component heating,0.3,Simulated relevance; industry served by company per public summary,Low
+356,EH-004,IND12,Die / mould / component heating,0.3,Simulated relevance; industry served by company per public summary,Low
+357,EH-004,IND13,Die / mould / component heating,0.9,Simulated relevance; industry served by company per public summary,Medium
+358,EH-004,IND14,Die / mould / component heating,0.3,Simulated relevance; industry served by company per public summary,Low
+359,EH-004,IND15,Die / mould / component heating,1.0,Simulated relevance; industry served by company per public summary,Medium
+360,EH-005,IND01,Barrel / nozzle heating,0.2,Simulated relevance; industry served by company per public summary,Low
+361,EH-005,IND02,Barrel / nozzle heating,0.3,Simulated relevance; industry served by company per public summary,Low
+362,EH-005,IND03,Barrel / nozzle heating,0.1,Simulated relevance; industry served by company per public summary,Low
+363,EH-005,IND04,Barrel / nozzle heating,0.2,Simulated relevance; industry served by company per public summary,Low
+364,EH-005,IND05,Barrel / nozzle heating,0.3,Simulated relevance; industry served by company per public summary,Low
+365,EH-005,IND06,Barrel / nozzle heating,0.2,Simulated relevance; industry served by company per public summary,Low
+366,EH-005,IND07,Barrel / nozzle heating,0.8,Simulated relevance; industry served by company per public summary,Medium
+367,EH-005,IND08,Barrel / nozzle heating,0.4,Simulated market-opportunity assumption,Medium-Low
+368,EH-005,IND09,Barrel / nozzle heating,0.3,Simulated relevance; industry served by company per public summary,Low
+369,EH-005,IND10,Barrel / nozzle heating,0.2,Simulated relevance; industry served by company per public summary,Low
+370,EH-005,IND11,Barrel / nozzle heating,0.3,Simulated relevance; industry served by company per public summary,Low
+371,EH-005,IND12,Barrel / nozzle heating,0.3,Simulated relevance; industry served by company per public summary,Low
+372,EH-005,IND13,Barrel / nozzle heating,0.9,Simulated relevance; industry served by company per public summary,Medium
+373,EH-005,IND14,Barrel / nozzle heating,0.3,Simulated relevance; industry served by company per public summary,Low
+374,EH-005,IND15,Barrel / nozzle heating,1.0,Simulated relevance; industry served by company per public summary,Medium
+375,EH-006,IND01,Hot-runner / nozzle heating,0.2,Simulated relevance; industry served by company per public summary,Low
+376,EH-006,IND02,Hot-runner / nozzle heating,0.3,Simulated relevance; industry served by company per public summary,Low
+377,EH-006,IND03,Hot-runner / nozzle heating,0.1,Simulated relevance; industry served by company per public summary,Low
+378,EH-006,IND04,Hot-runner / nozzle heating,0.2,Simulated relevance; industry served by company per public summary,Low
+379,EH-006,IND05,Hot-runner / nozzle heating,0.3,Simulated relevance; industry served by company per public summary,Low
+380,EH-006,IND06,Hot-runner / nozzle heating,0.2,Simulated relevance; industry served by company per public summary,Low
+381,EH-006,IND07,Hot-runner / nozzle heating,0.8,Simulated relevance; industry served by company per public summary,Medium
+382,EH-006,IND08,Hot-runner / nozzle heating,0.4,Simulated market-opportunity assumption,Medium-Low
+383,EH-006,IND09,Hot-runner / nozzle heating,0.3,Simulated relevance; industry served by company per public summary,Low
+384,EH-006,IND10,Hot-runner / nozzle heating,0.2,Simulated relevance; industry served by company per public summary,Low
+385,EH-006,IND11,Hot-runner / nozzle heating,0.3,Simulated relevance; industry served by company per public summary,Low
+386,EH-006,IND12,Hot-runner / nozzle heating,0.3,Simulated relevance; industry served by company per public summary,Low
+387,EH-006,IND13,Hot-runner / nozzle heating,0.9,Simulated relevance; industry served by company per public summary,Medium
+388,EH-006,IND14,Hot-runner / nozzle heating,0.3,Simulated relevance; industry served by company per public summary,Low
+389,EH-006,IND15,Hot-runner / nozzle heating,1.0,Simulated relevance; industry served by company per public summary,Medium
+390,EH-007,IND01,Surface / air / component heating,0.2,Simulated relevance; industry served by company per public summary,Low
+391,EH-007,IND02,Surface / air / component heating,0.3,Simulated relevance; industry served by company per public summary,Low
+392,EH-007,IND03,Surface / air / component heating,0.1,Simulated relevance; industry served by company per public summary,Low
+393,EH-007,IND04,Surface / air / component heating,0.2,Simulated relevance; industry served by company per public summary,Low
+394,EH-007,IND05,Surface / air / component heating,0.3,Simulated relevance; industry served by company per public summary,Low
+395,EH-007,IND06,Surface / air / component heating,0.2,Simulated relevance; industry served by company per public summary,Low
+396,EH-007,IND07,Surface / air / component heating,0.8,Simulated relevance; industry served by company per public summary,Medium
+397,EH-007,IND08,Surface / air / component heating,0.4,Simulated market-opportunity assumption,Medium-Low
+398,EH-007,IND09,Surface / air / component heating,0.3,Simulated relevance; industry served by company per public summary,Low
+399,EH-007,IND10,Surface / air / component heating,0.2,Simulated relevance; industry served by company per public summary,Low
+400,EH-007,IND11,Surface / air / component heating,0.3,Simulated relevance; industry served by company per public summary,Low
+401,EH-007,IND12,Surface / air / component heating,0.3,Simulated relevance; industry served by company per public summary,Low
+402,EH-007,IND13,Surface / air / component heating,0.9,Simulated relevance; industry served by company per public summary,Medium
+403,EH-007,IND14,Surface / air / component heating,0.3,Simulated relevance; industry served by company per public summary,Low
+404,EH-007,IND15,Surface / air / component heating,1.0,Simulated relevance; industry served by company per public summary,Medium
+405,EH-008,IND01,Furnace heating elements,0.6,Simulated relevance; industry served by company per public summary,Medium-Low
+406,EH-008,IND02,Furnace heating elements,0.5,Simulated relevance; industry served by company per public summary,Medium-Low
+407,EH-008,IND03,Furnace heating elements,0.3,Simulated relevance; industry served by company per public summary,Low
+408,EH-008,IND04,Furnace heating elements,0.1,Simulated relevance; industry served by company per public summary,Low
+409,EH-008,IND05,Furnace heating elements,0.2,Simulated relevance; industry served by company per public summary,Low
+410,EH-008,IND06,Furnace heating elements,0.2,Simulated relevance; industry served by company per public summary,Low
+411,EH-008,IND07,Furnace heating elements,0.7,Simulated relevance; industry served by company per public summary,Medium
+412,EH-008,IND08,Furnace heating elements,0.6,Simulated market-opportunity assumption,Medium-Low
+413,EH-008,IND09,Furnace heating elements,0.7,Simulated relevance; industry served by company per public summary,Medium
+414,EH-008,IND10,Furnace heating elements,0.5,Simulated relevance; industry served by company per public summary,Medium-Low
+415,EH-008,IND11,Furnace heating elements,0.4,Simulated relevance; industry served by company per public summary,Medium-Low
+416,EH-008,IND12,Furnace heating elements,0.4,Simulated relevance; industry served by company per public summary,Medium-Low
+417,EH-008,IND13,Furnace heating elements,0.6,Simulated relevance; industry served by company per public summary,Medium-Low
+418,EH-008,IND14,Furnace heating elements,0.3,Simulated relevance; industry served by company per public summary,Low
+419,EH-008,IND15,Furnace heating elements,0.4,Simulated relevance; industry served by company per public summary,Medium-Low
+420,EH-009,IND01,Laboratory heat treatment / testing,0.6,Simulated relevance; industry served by company per public summary,Medium-Low
+421,EH-009,IND02,Laboratory heat treatment / testing,0.5,Simulated relevance; industry served by company per public summary,Medium-Low
+422,EH-009,IND03,Laboratory heat treatment / testing,0.3,Simulated relevance; industry served by company per public summary,Low
+423,EH-009,IND04,Laboratory heat treatment / testing,0.1,Simulated relevance; industry served by company per public summary,Low
+424,EH-009,IND05,Laboratory heat treatment / testing,0.2,Simulated relevance; industry served by company per public summary,Low
+425,EH-009,IND06,Laboratory heat treatment / testing,0.2,Simulated relevance; industry served by company per public summary,Low
+426,EH-009,IND07,Laboratory heat treatment / testing,0.7,Simulated relevance; industry served by company per public summary,Medium
+427,EH-009,IND08,Laboratory heat treatment / testing,0.6,Simulated market-opportunity assumption,Medium-Low
+428,EH-009,IND09,Laboratory heat treatment / testing,0.7,Simulated relevance; industry served by company per public summary,Medium
+429,EH-009,IND10,Laboratory heat treatment / testing,0.5,Simulated relevance; industry served by company per public summary,Medium-Low
+430,EH-009,IND11,Laboratory heat treatment / testing,0.4,Simulated relevance; industry served by company per public summary,Medium-Low
+431,EH-009,IND12,Laboratory heat treatment / testing,0.4,Simulated relevance; industry served by company per public summary,Medium-Low
+432,EH-009,IND13,Laboratory heat treatment / testing,0.6,Simulated relevance; industry served by company per public summary,Medium-Low
+433,EH-009,IND14,Laboratory heat treatment / testing,0.3,Simulated relevance; industry served by company per public summary,Low
+434,EH-009,IND15,Laboratory heat treatment / testing,0.4,Simulated relevance; industry served by company per public summary,Medium-Low
+435,EH-010,IND01,Industrial heat treatment,0.6,Simulated relevance; industry served by company per public summary,Medium-Low
+436,EH-010,IND02,Industrial heat treatment,0.5,Simulated relevance; industry served by company per public summary,Medium-Low
+437,EH-010,IND03,Industrial heat treatment,0.3,Simulated relevance; industry served by company per public summary,Low
+438,EH-010,IND04,Industrial heat treatment,0.1,Simulated relevance; industry served by company per public summary,Low
+439,EH-010,IND05,Industrial heat treatment,0.2,Simulated relevance; industry served by company per public summary,Low
+440,EH-010,IND06,Industrial heat treatment,0.2,Simulated relevance; industry served by company per public summary,Low
+441,EH-010,IND07,Industrial heat treatment,0.7,Simulated relevance; industry served by company per public summary,Medium
+442,EH-010,IND08,Industrial heat treatment,0.6,Simulated market-opportunity assumption,Medium-Low
+443,EH-010,IND09,Industrial heat treatment,0.7,Simulated relevance; industry served by company per public summary,Medium
+444,EH-010,IND10,Industrial heat treatment,0.5,Simulated relevance; industry served by company per public summary,Medium-Low
+445,EH-010,IND11,Industrial heat treatment,0.4,Simulated relevance; industry served by company per public summary,Medium-Low
+446,EH-010,IND12,Industrial heat treatment,0.4,Simulated relevance; industry served by company per public summary,Medium-Low
+447,EH-010,IND13,Industrial heat treatment,0.6,Simulated relevance; industry served by company per public summary,Medium-Low
+448,EH-010,IND14,Industrial heat treatment,0.3,Simulated relevance; industry served by company per public summary,Low
+449,EH-010,IND15,Industrial heat treatment,0.4,Simulated relevance; industry served by company per public summary,Medium-Low
+450,EH-011,IND01,Drying / curing,0.6,Simulated relevance; industry served by company per public summary,Medium-Low
+451,EH-011,IND02,Drying / curing,0.5,Simulated relevance; industry served by company per public summary,Medium-Low
+452,EH-011,IND03,Drying / curing,0.3,Simulated relevance; industry served by company per public summary,Low
+453,EH-011,IND04,Drying / curing,0.1,Simulated relevance; industry served by company per public summary,Low
+454,EH-011,IND05,Drying / curing,0.2,Simulated relevance; industry served by company per public summary,Low
+455,EH-011,IND06,Drying / curing,0.2,Simulated relevance; industry served by company per public summary,Low
+456,EH-011,IND07,Drying / curing,0.7,Simulated relevance; industry served by company per public summary,Medium
+457,EH-011,IND08,Drying / curing,0.6,Simulated market-opportunity assumption,Medium-Low
+458,EH-011,IND09,Drying / curing,0.7,Simulated relevance; industry served by company per public summary,Medium
+459,EH-011,IND10,Drying / curing,0.5,Simulated relevance; industry served by company per public summary,Medium-Low
+460,EH-011,IND11,Drying / curing,0.4,Simulated relevance; industry served by company per public summary,Medium-Low
+461,EH-011,IND12,Drying / curing,0.4,Simulated relevance; industry served by company per public summary,Medium-Low
+462,EH-011,IND13,Drying / curing,0.6,Simulated relevance; industry served by company per public summary,Medium-Low
+463,EH-011,IND14,Drying / curing,0.3,Simulated relevance; industry served by company per public summary,Low
+464,EH-011,IND15,Drying / curing,0.4,Simulated relevance; industry served by company per public summary,Medium-Low
+465,EH-012,IND01,Heat tracing / high-temperature heating,0.3,Simulated relevance; industry served by company per public summary,Low
+466,EH-012,IND02,Heat tracing / high-temperature heating,0.2,Simulated relevance; industry served by company per public summary,Low
+467,EH-012,IND03,Heat tracing / high-temperature heating,0.2,Simulated relevance; industry served by company per public summary,Low
+468,EH-012,IND04,Heat tracing / high-temperature heating,0.8,Simulated relevance; industry served by company per public summary,Medium
+469,EH-012,IND05,Heat tracing / high-temperature heating,0.8,Simulated relevance; industry served by company per public summary,Medium
+470,EH-012,IND06,Heat tracing / high-temperature heating,0.5,Simulated relevance; industry served by company per public summary,Medium-Low
+471,EH-012,IND07,Heat tracing / high-temperature heating,0.2,Simulated relevance; industry served by company per public summary,Low
+472,EH-012,IND08,Heat tracing / high-temperature heating,0.3,Simulated market-opportunity assumption,Low
+473,EH-012,IND09,Heat tracing / high-temperature heating,0.4,Simulated relevance; industry served by company per public summary,Medium-Low
+474,EH-012,IND10,Heat tracing / high-temperature heating,0.4,Simulated relevance; industry served by company per public summary,Medium-Low
+475,EH-012,IND11,Heat tracing / high-temperature heating,0.5,Simulated relevance; industry served by company per public summary,Medium-Low
+476,EH-012,IND12,Heat tracing / high-temperature heating,0.7,Simulated relevance; industry served by company per public summary,Medium
+477,EH-012,IND13,Heat tracing / high-temperature heating,0.3,Simulated relevance; industry served by company per public summary,Low
+478,EH-012,IND14,Heat tracing / high-temperature heating,0.7,Simulated relevance; industry served by company per public summary,Medium
+479,EH-012,IND15,Heat tracing / high-temperature heating,0.4,Simulated relevance; industry served by company per public summary,Medium-Low
+480,EH-013,IND01,Floor / space heating,0.3,Simulated relevance; industry served by company per public summary,Low
+481,EH-013,IND02,Floor / space heating,0.2,Simulated relevance; industry served by company per public summary,Low
+482,EH-013,IND03,Floor / space heating,0.2,Simulated relevance; industry served by company per public summary,Low
+483,EH-013,IND04,Floor / space heating,0.8,Simulated relevance; industry served by company per public summary,Medium
+484,EH-013,IND05,Floor / space heating,0.8,Simulated relevance; industry served by company per public summary,Medium
+485,EH-013,IND06,Floor / space heating,0.5,Simulated relevance; industry served by company per public summary,Medium-Low
+486,EH-013,IND07,Floor / space heating,0.2,Simulated relevance; industry served by company per public summary,Low
+487,EH-013,IND08,Floor / space heating,0.3,Simulated market-opportunity assumption,Low
+488,EH-013,IND09,Floor / space heating,0.4,Simulated relevance; industry served by company per public summary,Medium-Low
+489,EH-013,IND10,Floor / space heating,0.4,Simulated relevance; industry served by company per public summary,Medium-Low
+490,EH-013,IND11,Floor / space heating,0.5,Simulated relevance; industry served by company per public summary,Medium-Low
+491,EH-013,IND12,Floor / space heating,0.7,Simulated relevance; industry served by company per public summary,Medium
+492,EH-013,IND13,Floor / space heating,0.3,Simulated relevance; industry served by company per public summary,Low
+493,EH-013,IND14,Floor / space heating,0.7,Simulated relevance; industry served by company per public summary,Medium
+494,EH-013,IND15,Floor / space heating,0.4,Simulated relevance; industry served by company per public summary,Medium-Low
+495,SC-001,IND01,Thermocouple signal extension,0.9,Simulated relevance; industry served by company per public summary,Medium
+496,SC-001,IND02,Thermocouple signal extension,0.8,Simulated relevance; industry served by company per public summary,Medium
+497,SC-001,IND03,Thermocouple signal extension,0.7,Simulated relevance; industry served by company per public summary,Medium
+498,SC-001,IND04,Thermocouple signal extension,0.6,Simulated relevance; industry served by company per public summary,Medium-Low
+499,SC-001,IND05,Thermocouple signal extension,0.8,Simulated relevance; industry served by company per public summary,Medium
+500,SC-001,IND06,Thermocouple signal extension,0.8,Simulated relevance; industry served by company per public summary,Medium
+501,SC-001,IND07,Thermocouple signal extension,0.4,Simulated relevance; industry served by company per public summary,Medium-Low
+502,SC-001,IND08,Thermocouple signal extension,0.3,Simulated market-opportunity assumption,Low
+503,SC-001,IND09,Thermocouple signal extension,0.5,Simulated relevance; industry served by company per public summary,Medium-Low
+504,SC-001,IND10,Thermocouple signal extension,0.5,Simulated relevance; industry served by company per public summary,Medium-Low
+505,SC-001,IND11,Thermocouple signal extension,0.3,Simulated relevance; industry served by company per public summary,Low
+506,SC-001,IND12,Thermocouple signal extension,0.6,Simulated relevance; industry served by company per public summary,Medium-Low
+507,SC-001,IND13,Thermocouple signal extension,0.5,Simulated relevance; industry served by company per public summary,Medium-Low
+508,SC-001,IND14,Thermocouple signal extension,0.8,Simulated relevance; industry served by company per public summary,Medium
+509,SC-001,IND15,Thermocouple signal extension,0.8,Simulated relevance; industry served by company per public summary,Medium
+510,SC-002,IND01,Thermocouple signal extension,0.9,Simulated relevance; industry served by company per public summary,Medium
+511,SC-002,IND02,Thermocouple signal extension,0.8,Simulated relevance; industry served by company per public summary,Medium
+512,SC-002,IND03,Thermocouple signal extension,0.7,Simulated relevance; industry served by company per public summary,Medium
+513,SC-002,IND04,Thermocouple signal extension,0.6,Simulated relevance; industry served by company per public summary,Medium-Low
+514,SC-002,IND05,Thermocouple signal extension,0.8,Simulated relevance; industry served by company per public summary,Medium
+515,SC-002,IND06,Thermocouple signal extension,0.8,Simulated relevance; industry served by company per public summary,Medium
+516,SC-002,IND07,Thermocouple signal extension,0.4,Simulated relevance; industry served by company per public summary,Medium-Low
+517,SC-002,IND08,Thermocouple signal extension,0.3,Simulated market-opportunity assumption,Low
+518,SC-002,IND09,Thermocouple signal extension,0.5,Simulated relevance; industry served by company per public summary,Medium-Low
+519,SC-002,IND10,Thermocouple signal extension,0.5,Simulated relevance; industry served by company per public summary,Medium-Low
+520,SC-002,IND11,Thermocouple signal extension,0.3,Simulated relevance; industry served by company per public summary,Low
+521,SC-002,IND12,Thermocouple signal extension,0.6,Simulated relevance; industry served by company per public summary,Medium-Low
+522,SC-002,IND13,Thermocouple signal extension,0.5,Simulated relevance; industry served by company per public summary,Medium-Low
+523,SC-002,IND14,Thermocouple signal extension,0.8,Simulated relevance; industry served by company per public summary,Medium
+524,SC-002,IND15,Thermocouple signal extension,0.8,Simulated relevance; industry served by company per public summary,Medium
+525,SC-003,IND01,Not verified,0.9,Simulated relevance; industry served by company per public summary,Medium
+526,SC-003,IND02,Not verified,0.3,Simulated relevance; industry served by company per public summary,Low
+527,SC-003,IND03,Not verified,0.2,Simulated relevance; industry served by company per public summary,Low
+528,SC-003,IND04,Not verified,0.3,Simulated relevance; industry served by company per public summary,Low
+529,SC-003,IND05,Not verified,0.3,Simulated relevance; industry served by company per public summary,Low
+530,SC-003,IND06,Not verified,0.3,Simulated relevance; industry served by company per public summary,Low
+531,SC-003,IND07,Not verified,0.1,Simulated relevance; industry served by company per public summary,Low
+532,SC-003,IND09,Not verified,0.2,Simulated relevance; industry served by company per public summary,Low
+533,SC-003,IND10,Not verified,0.2,Simulated relevance; industry served by company per public summary,Low
+534,SC-003,IND11,Not verified,0.1,Simulated relevance; industry served by company per public summary,Low
+535,SC-003,IND12,Not verified,0.2,Simulated relevance; industry served by company per public summary,Low
+536,SC-003,IND13,Not verified,0.2,Simulated relevance; industry served by company per public summary,Low
+537,SC-003,IND14,Not verified,0.3,Simulated relevance; industry served by company per public summary,Low
+538,SC-003,IND15,Not verified,0.3,Simulated relevance; industry served by company per public summary,Low
+539,SC-004,IND01,Instrument signal wiring,0.7,Simulated relevance; industry served by company per public summary,Medium
+540,SC-004,IND02,Instrument signal wiring,0.5,Simulated relevance; industry served by company per public summary,Medium-Low
+541,SC-004,IND03,Instrument signal wiring,0.6,Simulated relevance; industry served by company per public summary,Medium-Low
+542,SC-004,IND04,Instrument signal wiring,0.9,Simulated relevance; industry served by company per public summary,Medium
+543,SC-004,IND05,Instrument signal wiring,0.9,Simulated relevance; industry served by company per public summary,Medium
+544,SC-004,IND06,Instrument signal wiring,0.9,Simulated relevance; industry served by company per public summary,Medium
+545,SC-004,IND07,Instrument signal wiring,0.4,Simulated relevance; industry served by company per public summary,Medium-Low
+546,SC-004,IND08,Instrument signal wiring,0.5,Simulated market-opportunity assumption,Medium-Low
+547,SC-004,IND09,Instrument signal wiring,0.4,Simulated relevance; industry served by company per public summary,Medium-Low
+548,SC-004,IND10,Instrument signal wiring,0.5,Simulated relevance; industry served by company per public summary,Medium-Low
+549,SC-004,IND11,Instrument signal wiring,0.7,Simulated relevance; industry served by company per public summary,Medium
+550,SC-004,IND12,Instrument signal wiring,0.8,Simulated relevance; industry served by company per public summary,Medium
+551,SC-004,IND13,Instrument signal wiring,0.5,Simulated relevance; industry served by company per public summary,Medium-Low
+552,SC-004,IND14,Instrument signal wiring,1.0,Simulated relevance; industry served by company per public summary,Medium
+553,SC-004,IND15,Instrument signal wiring,0.5,Simulated relevance; industry served by company per public summary,Medium-Low
+554,SC-005,IND01,Control wiring,0.7,Simulated relevance; industry served by company per public summary,Medium
+555,SC-005,IND02,Control wiring,0.5,Simulated relevance; industry served by company per public summary,Medium-Low
+556,SC-005,IND03,Control wiring,0.6,Simulated relevance; industry served by company per public summary,Medium-Low
+557,SC-005,IND04,Control wiring,0.9,Simulated relevance; industry served by company per public summary,Medium
+558,SC-005,IND05,Control wiring,0.9,Simulated relevance; industry served by company per public summary,Medium
+559,SC-005,IND06,Control wiring,0.9,Simulated relevance; industry served by company per public summary,Medium
+560,SC-005,IND07,Control wiring,0.4,Simulated relevance; industry served by company per public summary,Medium-Low
+561,SC-005,IND08,Control wiring,0.5,Simulated market-opportunity assumption,Medium-Low
+562,SC-005,IND09,Control wiring,0.4,Simulated relevance; industry served by company per public summary,Medium-Low
+563,SC-005,IND10,Control wiring,0.5,Simulated relevance; industry served by company per public summary,Medium-Low
+564,SC-005,IND11,Control wiring,0.7,Simulated relevance; industry served by company per public summary,Medium
+565,SC-005,IND12,Control wiring,0.8,Simulated relevance; industry served by company per public summary,Medium
+566,SC-005,IND13,Control wiring,0.5,Simulated relevance; industry served by company per public summary,Medium-Low
+567,SC-005,IND14,Control wiring,1.0,Simulated relevance; industry served by company per public summary,Medium
+568,SC-005,IND15,Control wiring,0.5,Simulated relevance; industry served by company per public summary,Medium-Low
+569,SC-006,IND01,Power distribution,0.7,Simulated relevance; industry served by company per public summary,Medium
+570,SC-006,IND02,Power distribution,0.5,Simulated relevance; industry served by company per public summary,Medium-Low
+571,SC-006,IND03,Power distribution,0.6,Simulated relevance; industry served by company per public summary,Medium-Low
+572,SC-006,IND04,Power distribution,0.9,Simulated relevance; industry served by company per public summary,Medium
+573,SC-006,IND05,Power distribution,0.9,Simulated relevance; industry served by company per public summary,Medium
+574,SC-006,IND06,Power distribution,0.9,Simulated relevance; industry served by company per public summary,Medium
+575,SC-006,IND07,Power distribution,0.4,Simulated relevance; industry served by company per public summary,Medium-Low
+576,SC-006,IND08,Power distribution,0.5,Simulated market-opportunity assumption,Medium-Low
+577,SC-006,IND09,Power distribution,0.4,Simulated relevance; industry served by company per public summary,Medium-Low
+578,SC-006,IND10,Power distribution,0.5,Simulated relevance; industry served by company per public summary,Medium-Low
+579,SC-006,IND11,Power distribution,0.7,Simulated relevance; industry served by company per public summary,Medium
+580,SC-006,IND12,Power distribution,0.8,Simulated relevance; industry served by company per public summary,Medium
+581,SC-006,IND13,Power distribution,0.5,Simulated relevance; industry served by company per public summary,Medium-Low
+582,SC-006,IND14,Power distribution,1.0,Simulated relevance; industry served by company per public summary,Medium
+583,SC-006,IND15,Power distribution,0.5,Simulated relevance; industry served by company per public summary,Medium-Low
+584,SC-007,IND01,High-temperature / harsh-environment wiring,0.7,Simulated relevance; industry served by company per public summary,Medium
+585,SC-007,IND02,High-temperature / harsh-environment wiring,0.5,Simulated relevance; industry served by company per public summary,Medium-Low
+586,SC-007,IND03,High-temperature / harsh-environment wiring,0.3,Simulated relevance; industry served by company per public summary,Low
+587,SC-007,IND04,High-temperature / harsh-environment wiring,0.6,Simulated relevance; industry served by company per public summary,Medium-Low
+588,SC-007,IND05,High-temperature / harsh-environment wiring,0.7,Simulated relevance; industry served by company per public summary,Medium
+589,SC-007,IND06,High-temperature / harsh-environment wiring,0.8,Simulated relevance; industry served by company per public summary,Medium
+590,SC-007,IND07,High-temperature / harsh-environment wiring,0.2,Simulated relevance; industry served by company per public summary,Low
+591,SC-007,IND08,High-temperature / harsh-environment wiring,0.1,Simulated market-opportunity assumption,Low
+592,SC-007,IND09,High-temperature / harsh-environment wiring,0.8,Simulated relevance; industry served by company per public summary,Medium
+593,SC-007,IND10,High-temperature / harsh-environment wiring,0.9,Simulated relevance; industry served by company per public summary,Medium
+594,SC-007,IND11,High-temperature / harsh-environment wiring,0.3,Simulated relevance; industry served by company per public summary,Low
+595,SC-007,IND12,High-temperature / harsh-environment wiring,0.4,Simulated relevance; industry served by company per public summary,Medium-Low
+596,SC-007,IND13,High-temperature / harsh-environment wiring,0.3,Simulated relevance; industry served by company per public summary,Low
+597,SC-007,IND14,High-temperature / harsh-environment wiring,0.6,Simulated relevance; industry served by company per public summary,Medium-Low
+598,SC-007,IND15,High-temperature / harsh-environment wiring,0.6,Simulated relevance; industry served by company per public summary,Medium-Low
+599,SC-008,IND01,Pipe / vessel heat tracing,0.2,Simulated relevance; industry served by company per public summary,Low
+600,SC-008,IND02,Pipe / vessel heat tracing,0.1,Simulated relevance; industry served by company per public summary,Low
+601,SC-008,IND03,Pipe / vessel heat tracing,0.2,Simulated relevance; industry served by company per public summary,Low
+602,SC-008,IND04,Pipe / vessel heat tracing,0.9,Simulated relevance; industry served by company per public summary,Medium
+603,SC-008,IND05,Pipe / vessel heat tracing,0.9,Simulated relevance; industry served by company per public summary,Medium
+604,SC-008,IND06,Pipe / vessel heat tracing,0.5,Simulated relevance; industry served by company per public summary,Medium-Low
+605,SC-008,IND07,Pipe / vessel heat tracing,0.1,Simulated relevance; industry served by company per public summary,Low
+606,SC-008,IND08,Pipe / vessel heat tracing,0.4,Simulated market-opportunity assumption,Medium-Low
+607,SC-008,IND09,Pipe / vessel heat tracing,0.2,Simulated relevance; industry served by company per public summary,Low
+608,SC-008,IND10,Pipe / vessel heat tracing,0.3,Simulated relevance; industry served by company per public summary,Low
+609,SC-008,IND11,Pipe / vessel heat tracing,0.3,Simulated relevance; industry served by company per public summary,Low
+610,SC-008,IND12,Pipe / vessel heat tracing,0.8,Simulated relevance; industry served by company per public summary,Medium
+611,SC-008,IND13,Pipe / vessel heat tracing,0.2,Simulated relevance; industry served by company per public summary,Low
+612,SC-008,IND14,Pipe / vessel heat tracing,0.8,Simulated relevance; industry served by company per public summary,Medium
+613,SC-008,IND15,Pipe / vessel heat tracing,0.3,Simulated relevance; industry served by company per public summary,Low
+614,SC-009,IND01,Thermocouple / heating conductors,0.3,Simulated relevance; industry served by company per public summary,Low
+615,SC-009,IND02,Thermocouple / heating conductors,0.2,Simulated relevance; industry served by company per public summary,Low
+616,SC-009,IND03,Thermocouple / heating conductors,0.1,Simulated relevance; industry served by company per public summary,Low
+617,SC-009,IND04,Thermocouple / heating conductors,0.1,Simulated relevance; industry served by company per public summary,Low
+618,SC-009,IND05,Thermocouple / heating conductors,0.2,Simulated relevance; industry served by company per public summary,Low
+619,SC-009,IND06,Thermocouple / heating conductors,0.3,Simulated relevance; industry served by company per public summary,Low
+620,SC-009,IND07,Thermocouple / heating conductors,0.3,Simulated relevance; industry served by company per public summary,Low
+621,SC-009,IND08,Thermocouple / heating conductors,0.1,Simulated market-opportunity assumption,Low
+622,SC-009,IND09,Thermocouple / heating conductors,0.4,Simulated relevance; industry served by company per public summary,Medium-Low
+623,SC-009,IND10,Thermocouple / heating conductors,0.4,Simulated relevance; industry served by company per public summary,Medium-Low
+624,SC-009,IND11,Thermocouple / heating conductors,0.3,Simulated relevance; industry served by company per public summary,Low
+625,SC-009,IND12,Thermocouple / heating conductors,0.2,Simulated relevance; industry served by company per public summary,Low
+626,SC-009,IND13,Thermocouple / heating conductors,0.4,Simulated relevance; industry served by company per public summary,Medium-Low
+627,SC-009,IND14,Thermocouple / heating conductors,0.2,Simulated relevance; industry served by company per public summary,Low
+628,SC-009,IND15,Thermocouple / heating conductors,0.9,Simulated relevance; industry served by company per public summary,Medium

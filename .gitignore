@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Secrets
+.env
+.streamlit/secrets.toml
+
+# Local database & generated data (rebuilt automatically on first run)
+data/*.db
+data/*.db-journal
+data/synthetic/*.csv
+data/processed/*
+!data/processed/.gitkeep
+models/trained_models/*
+!models/trained_models/.gitkeep
+
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/
