@@ -1,7 +1,7 @@
 # ThermoGrowth AI
 ### Intelligent Revenue Operations & Growth Strategy Platform – built around the public business context of Tempsens Instruments
 
-### ▶ Live app: [ThermoGrowth AI – Revenue Operations Platform](https://LIVE-APP-LINK-PENDING.streamlit.app/)
+### ▶ Live app: [ThermoGrowth AI – Revenue Operations Platform](https://thermogrowth-ai.streamlit.app/)
 
 > **Disclaimer.** This is an independently developed prototype using publicly available company and product information alongside simulated commercial data. It is not an official Tempsens application and does not represent actual internal company performance.
 >
