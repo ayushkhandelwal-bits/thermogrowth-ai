@@ -16,9 +16,9 @@ def style(fig: go.Figure, title: str, x: str | None = None, y: str | None = None
     fig.update_layout(
         title=dict(text=title, font=dict(size=15, color=COLORS["navy"]), x=0, xanchor="left"),
         font=dict(family=FONT, size=12, color="#334155"), height=height,
-        margin=dict(l=10, r=10, t=50, b=10), paper_bgcolor="white", plot_bgcolor="white",
+        margin=dict(l=10, r=10, t=50, b=10 if not legend else 40), paper_bgcolor="white", plot_bgcolor="white",
         colorway=SERIES, showlegend=legend,
-        legend=dict(orientation="h", yanchor="bottom", y=1.0, xanchor="right", x=1, title=None, font=dict(size=11)),
+        legend=dict(orientation="h", yanchor="top", y=-0.18, xanchor="left", x=0, title=None, font=dict(size=11)),
         hoverlabel=dict(bgcolor="white", font_size=12),
     )
     fig.update_xaxes(title_text=x, showgrid=False, linecolor=COLORS["grid"], ticks="outside", tickcolor=COLORS["grid"])

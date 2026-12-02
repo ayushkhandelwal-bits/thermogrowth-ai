@@ -642,7 +642,7 @@ def structured_insights(model: dict, lc: pd.DataFrame, sla_summary: pd.DataFrame
         key="leakage", title=f"Largest funnel leakage: {prev} → {leak.stage}",
         observation=f"{int(leak.leakage)} records drop between {prev} and {leak.stage} ({leak.conversion_from_previous_pct:.0f}% convert).",
         diagnosis={"MQL": "MQL criteria filter out many enquiries – check whether fit/intent thresholds suit industrial buyers.",
-                   "SAL": "Sales is rejecting MQLs – see rejection reasons by channel in the Feedback Loop.",
+                   "SAL": "Sales is rejecting MQLs – see rejection reasons by channel in 1 · Demand › Sales feedback.",
                    "SQL": "Accepted leads fail discovery (budget, timeline, application fit).",
                    "Opportunity": "Qualified leads are not being converted into valued opportunities quickly.",
                    "Won": "Opportunities are lost at quotation / negotiation – see lost-reason Pareto."}.get(leak.stage, ""),

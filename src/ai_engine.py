@@ -211,7 +211,7 @@ def q_marketing_increase(ctx, q):
     return Answer("scenario_marketing", f"A {pct:+.0f}% marketing budget (same channel mix) is modelled to change enquiries by {(r1['enquiries'] / r0['enquiries'] - 1) * 100:+.1f}% and revenue by {inr(r1['revenue'] - r0['revenue'])} over 12 months.",
                   fig.round(1), f"Spend changes by {inr(r1['marketing_spend'] - r0['marketing_spend'])}; incremental new-business gross profit {inr((r1['gross_profit'] - r0['gross_profit']))}.",
                   "Lead response to spend has diminishing returns (elasticity 0.4–0.7 by channel), so enquiries grow less than proportionally.",
-                  "Run the change in the Strategy Simulator with a channel-specific allocation rather than a flat increase.",
+                  "Run the change in 5 · Plan › Strategy simulator with a channel-specific allocation rather than a flat increase.",
                   f"Scenario engine on the 12-month synthetic baseline ({ctx.base['window']})", "Modelled estimate, not a guaranteed outcome.")
 
 
@@ -228,7 +228,7 @@ def q_quote_improvement(ctx, q):
     return Answer("scenario_quotation", f"Improving quotation→negotiation conversion by {pp:.0f} percentage points is modelled to add {inr(r1['revenue'] - r0['revenue'])} revenue over 12 months.",
                   fig.round(0), f"Baseline quotation-stage conversion: Project/OEM {ctx.base['stage']['Project/OEM']['p_neg']:.0%}, MRO {ctx.base['stage']['MRO']['p_neg']:.0%}.",
                   "Because stages are chained, a quotation-stage uplift compounds with the downstream negotiation win rate.",
-                  "Target the dominant rejection reason (see Sales Funnel → Lost analysis) to realise the uplift.",
+                  "Target the dominant rejection reason (see 3 · Pipeline › Lost deals) to realise the uplift.",
                   f"Scenario engine on the 12-month synthetic baseline ({ctx.base['window']})", "Modelled estimate, not a guaranteed outcome.")
 
 
@@ -242,7 +242,7 @@ def q_revenue_summary(ctx, q):
     return Answer("revenue_summary", f"Revenue in the selection is {inr(k['Total revenue'])} with {k['Gross margin']:.1f}% gross margin from {k['Orders won']:,} booked orders.",
                   fig.round(1), f"Last-3-month average vs first-3-month average: {trend:+.1f}%." if not np.isnan(trend) else "",
                   "MRO repeat orders provide a steadier base; Project/OEM orders are lumpier.",
-                  "See Revenue Forecasting for model-based projections with intervals.",
+                  "See 5 · Plan › Forecast for model-based projections with intervals.",
                   _source(ctx, ["orders"]), "", dict(x="month", y="revenue", df=m))
 
 

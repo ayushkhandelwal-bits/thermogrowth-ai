@@ -37,35 +37,23 @@ The full **source register** (URLs, access date, extracted information, verifica
 5. Spend not linked to long-term outcomes → *Marketing ROI, attribution & incrementality*
 6. No unified forward-looking view → *Forecasting & strategy simulator*
 
-## 5. Product functionality (13 modules)
-| # | Module | Highlights |
+## 5. Product functionality – organised around one agenda
+The whole app answers one question: **where is revenue leaking between marketing and sales, why, who owns the fix – and did it work?**
+Pages follow the funnel in order, and every page shows an agenda stepper and the single question it answers.
+
+| Page | Question it answers | What is on it |
 |---|---|---|
-| 1 | Executive Command Centre | 10 dynamic KPIs, 8 charts, data-driven management insights with methodology |
-| 2 | Business Context & Products | Public disclosures with sources, product catalogue, per-product performance, product × industry matrix (5 metrics), Market Opportunity Finder with adjustable weights |
-| 3 | Marketing Channel Intelligence | 11 channels, CTR/CPC/CPL/ROI, campaign ROI, first/last/linear attribution with limitations, exhibition ROI (3/6/12-month windows), incrementality test designer & readout |
-| 4 | Customer & Industry Intelligence | RFM, K-Means (silhouette), value tiers, new/existing, active/inactive, industry comparison, cross-sell with reasons |
-| 5 | Lead Management & AI Scoring | Search/filter, status & rep updates written to DB, follow-up logging, lead history; LR vs RF vs XGBoost with temporal split, ROC-AUC/PR-AUC/F1/Brier, calibration, confusion matrix, SHAP drivers; configurable assignment (never automatic) |
-| 6 | Sales Funnel & Quotations | Stage counts/values/durations/drop-off, quotation discount/revision/time-to-quote analysis, lost-reason Pareto, context-adjusted rep performance |
-| 7 | Project/OEM Intelligence | Open/weighted pipeline, expected monthly closures, 3 forecast bases, alerts (stuck evaluation, delayed quote, low engagement, approaching close, missing info) |
-| 8 | MRO & Repeat Purchase | Customer × product reorder windows with confidence, back-test of 3 approaches, cohorts, inactivity, reactivation list, cross-sell |
-| 9 | Forecasting & Financials | Revenue/GP/margin/AOV/CAC/LTV/LTV:CAC/payback; MA, Holt, ARIMA, GBM with chronological hold-out (MAE/RMSE/MAPE/sMAPE, interval coverage); separate pipeline & MRO forecasts (no double counting) |
-| 10 | Strategy Simulator | Strategies A–G, presets, save/rename/duplicate/delete, comparison & CSV export, revenue bridge, tornado sensitivity, data-driven recommendations transferable to the simulator |
-| 11 | AI Revenue Copilot | Intent → approved read-only analytics → 7-part answer; optional OpenAI narration; deterministic fallback |
-| 12 | Data Management & Architecture | Inventory, quality, integrity & reconciliation checks, regenerate (seed / volume / months), reset with confirmation, CSV upload with validation, exports, schema viewer, read-only SQL, architecture & integration plan |
-| 13 | Problem → Solution Framework | Six problems with approach, solution, illustrative live output, impact, complexity and data limitations |
+| **Revenue Cockpit** | Where is revenue leaking, why, who owns the fix, did it work? | Golden-thread cards (leak → cause → owner → result); the five RevOps metrics (stage conversion, speed to lead, pipeline velocity, CAC, forecast accuracy) plus revenue, coverage, SLA compliance, deals at risk; governed funnel and leakage chart; decision cards (Observation → Diagnosis → Decision → Owner → Outcome → Measurement) that create actions; Revenue Copilot; folded business-performance detail |
+| **1 · Demand** | Which channels bring enquiries that turn into orders? | Channel KPIs (CTR, CPC, CPL, ROI), campaigns, first/last/linear attribution + incrementality test, exhibition ROI (3/6/12 months), product × industry matrix and opportunity finder, Sales → Marketing feedback |
+| **2 · Leads & handoff** | Do good leads reach Sales fast – and are they accepted? | Lead/MQL/SAL/SQL/Opportunity/Won/Lost definitions and MQL criteria, routing rules, Sales acceptance with reasons, SLAs & escalations, prioritised lead workbench (ML probability vs rule-based score, engagement signals), model validation, SHAP and assignment |
+| **3 · Pipeline** | Where do deals stall or get lost, which are at risk? | Stage funnel & durations, quotation analysis, lost-reason Pareto, explainable deal-risk scores + Project/OEM alerts, Project/OEM pipeline & three forecast bases, velocity by segment, context-adjusted rep performance |
+| **4 · Customers & MRO** | Which customers will reorder, lapse or buy more? | Customer × product reorder windows with back-test, repeat demand, cohorts & inactivity, cross-sell with reasons, RFM / K-means / value segments, industry comparison |
+| **5 · Plan** | Can we hit the target, which levers matter most? | Revenue-target backward planner + pipeline coverage, revenue forecast (4 models, hold-out), pipeline & MRO forecasts (not added together), financials (CAC, LTV, payback), strategy simulator (A–G, scenarios, sensitivity, recommendations) |
+| **6 · Act** | Who is fixing what – and did it work? | Action register, update & before/after measurement, approvals and audit trail, daily / weekly / monthly / quarterly reviews ending in decisions |
+| **About, data & governance** | Why does the tool exist, can I trust it? | Problem framework, public company & product data with sources, data inventory / quality / controls / schema / SQL, six-layer architecture, AI governance (gate, validation, drift, bias, approvals, audit), 90-day roadmap |
 
-**RevOps execution layer (v1.1)** – six further modules turn analytics into owned execution:
-
-| Module | Highlights |
-|---|---|
-| Funnel Governance & SLAs | Editable Lead/MQL/SAL/SQL/Opportunity/Won/Lost definitions; configurable MQL criteria (score, value, excluded enquiry types, MRO fast-track); first-match handoff/routing rules; Sales accept/reject queue with reasons; 7 illustrative SLAs with compliance, breaches, escalations and overdue lists |
-| Operating Cadence | Daily (new/unassigned leads, SLA breaches, overdue follow-ups, data-quality alerts), Weekly (conversion vs prior period, leakage, pipeline movement, deals at risk, pending actions), Monthly (channel/campaign ROI, conversion by source, CAC, lead-scoring performance), Quarterly (editable targets vs actual, forecast accuracy, ICP review, sales capacity, priorities) – each ends with decisions and "create action" buttons |
-| Action Centre | Problem, evidence, root cause, intervention, function, owner, priority, deadline, expected impact, status/progress, baseline → live → recorded metric values, approval workflow, full update log |
-| Pipeline Planning & Deal Risk | Revenue-target backward planner (won orders → opportunities → SQL → SAL → MQL → enquiries → indicative spend; MRO run-rate offset), pipeline coverage, sensitivity; velocity by industry/product/region/business type; explainable rule-based deal-risk scores with next actions |
-| Marketing ↔ Sales Feedback | Rejection reasons and closed-won/lost by channel, industry and product; objections; recommendations to Marketing; observed engagement vs inferred intent for Sales prioritisation |
-| 90-Day Roadmap & AI Governance | Editable 30-60-90 plan; predictive vs rule-based register; data-quality gate; model validation; PSI drift; segment bias; human approval for customer-facing actions; AI audit log |
-
-The Executive Command Centre now leads with the five RevOps metrics (stage conversion, speed to lead, pipeline velocity, CAC, forecast accuracy) plus SLA compliance, pipeline coverage, deals at risk and unresolved actions, and presents insights as Observation → Diagnosis → Decision → Owner → Outcome → Measurement. Data Management → Architecture adds the six-layer RevOps architecture. All SLA thresholds, definitions, routing rules and targets are illustrative and editable – not Tempsens policies; sales acceptance decisions are simulated.
+Each page composes sections from `views/` (one module per analytical area, each exposing `render(slots)`), so a section exists once and is placed
+exactly where its question is answered. `tests/test_structure.py` checks that no section is silently dropped.
 
 Global sidebar filters (date, vertical, category, industry, geography, channel, customer type, Project/OEM vs MRO, direct vs distributor) apply across pages.
 
@@ -88,7 +76,8 @@ Public sources + Synthetic data → Ingestion (etl_pipeline) → Validation & ET
 thermogrowth-ai/
 ├── app.py                  # navigation, global filters
 ├── config.py               # paths, env, palette, volume presets
-├── pages/                  # 13 modules
+├── pages/                  # 8 agenda pages (cockpit, 6 funnel/decision steps, about)
+├── views/                  # analytical sections, each with render(slots)
 ├── components/             # ui.py (header, KPI cards, insight/3-question panels, chart+data blocks),
 │                           # charts.py (Plotly styles), filters.py (sidebar), state.py (versioned caches)
 ├── database/               # schema.sql, db_manager.py, seed_data.py
@@ -98,7 +87,7 @@ thermogrowth-ai/
 ├── data/{public,synthetic,raw,processed}
 ├── models/model_metadata.json
 ├── assets/{styles.css,logo.png}
-└── tests/                  # data, metrics, scenarios, database, revops (39 tests)
+└── tests/                  # data, metrics, scenarios, database, revops (41 tests)
 ```
 (The suggested `sidebar.py / kpi_cards.py / tables.py / insight_cards.py` are consolidated into `components/ui.py` and `components/filters.py`.)
 
@@ -133,7 +122,7 @@ cp .env.example .env          # optional: add OPENAI_API_KEY
 ```bash
 streamlit run app.py          # first run builds data/thermogrowth.db automatically (~10 s)
 python -m database.seed_data --seed 42 --volume standard --export-csv   # optional manual rebuild
-pytest -q                     # 39 tests
+pytest -q                     # 41 tests
 ```
 
 ## 16. Streamlit Community Cloud deployment

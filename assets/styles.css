@@ -23,3 +23,11 @@ section[data-testid="stSidebar"] [data-baseweb="tag"] * { color:#FFFFFF !importa
 .tg-card { border:1px solid #E5E9F0; border-radius:8px; padding:14px 16px; background:white; margin-bottom:10px; }
 .tg-card h4 { margin:0 0 6px 0; color:#0B1F33; font-size:1rem; }
 .tg-small { font-size:0.82rem; color:#475569; }
+.tg-agenda { display:flex; flex-wrap:wrap; align-items:center; gap:4px; margin:4px 0 2px 0; }
+.tg-step { font-size:0.78rem; padding:3px 10px; border-radius:12px; background:#EEF2F6; color:#475569; border:1px solid #E2E8F0; }
+.tg-step-on { background:#0F766E; color:#FFFFFF; border-color:#0F766E; font-weight:700; }
+.tg-arrow { color:#94A3B8; font-size:0.8rem; }
+.tg-question { font-size:0.95rem; color:#0B1F33; font-weight:600; margin:6px 0 10px 0; }
+.tg-thread { border:1px solid #E5E9F0; border-top:4px solid #0F766E; border-radius:8px; padding:12px 14px; background:white; min-height:150px; }
+.tg-thread h5 { margin:0 0 4px 0; color:#0F766E; font-size:0.8rem; text-transform:uppercase; letter-spacing:.04em; }
+.tg-thread .big { font-size:1.15rem; font-weight:700; color:#0B1F33; margin-bottom:4px; }

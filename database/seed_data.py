@@ -7,6 +7,8 @@ from __future__ import annotations
 import argparse
 import json
 
+import pandas as pd
+
 import config
 from database import db_manager as db
 from src import etl_pipeline
@@ -39,6 +41,34 @@ def seed_revops() -> None:
     o = db.read_table("orders")
     q = o.groupby(o.order_date.dt.to_period("Q")).revenue.sum() if len(o) else None
     revops.seed_config(db.get_engine(), q)
+    seed_demo_actions()
+
+
+def seed_demo_actions() -> None:
+    """Seed a few clearly labelled example actions so the Act page demonstrates the workflow on a fresh deploy."""
+    e = db.get_engine()
+    if len(revops.read(e, "actions")):
+        return
+    from src import analytics as an
+    from src import mro_prediction as mp
+
+    m = an.build_model(db.read_all())
+    as_of = m["orders"].order_date.max()
+    lc = revops.classify(m, revops.mql_criteria(e))
+    sla = revops.read(e, "sla_config")
+    s, _ = revops.sla_status(m, lc, sla, as_of)
+    risk = revops.deal_risk(m, as_of, sla)
+    pred = mp.predict(m["lines"], m["products"], as_of)
+    snap = revops.snapshot(m, lc, s, risk, pred, {}, float("nan"))
+    for i, x in enumerate(revops.structured_insights(m, lc, s, risk, pred, {}, None)[:3]):
+        aid = revops.create_action(e, source="Demo example (seeded)", title=x["title"], problem=x["observation"], evidence=x["observation"],
+                                   root_cause=x["diagnosis"], intervention=x["decision"], responsible_function=x["function"], owner=x["owner"],
+                                   priority="High", deadline=str((pd.Timestamp.today() + pd.Timedelta(days=30 + 15 * i)).date()),
+                                   expected_impact=x["outcome"], metric_key=x["metric_key"], baseline_value=snap.get(x["metric_key"]),
+                                   customer_facing=x.get("customer_facing", 0))
+        if i == 0:
+            revops.update_action(e, aid, {"status": "In progress", "progress_pct": 40.0,
+                                          "outcome_notes": "Demo example: leakage review scheduled with Marketing & Sales heads"})
 
 
 def ensure_database() -> None:

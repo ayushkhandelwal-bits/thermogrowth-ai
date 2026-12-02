@@ -13,36 +13,21 @@ st.set_page_config(page_title=f"{config.APP_NAME}", page_icon="🌡️", layout=
 from components import filters, state  # noqa: E402
 
 PAGES = {
-    "Overview": [
-        st.Page("pages/executive_dashboard.py", title="Executive Command Centre", icon=":material/space_dashboard:", default=True),
-        st.Page("pages/problem_solution.py", title="Problem & Solution Framework", icon=":material/lightbulb:"),
-        st.Page("pages/product_intelligence.py", title="Business Context & Products", icon=":material/precision_manufacturing:"),
+    "Revenue cockpit": [
+        st.Page("pages/overview.py", title="Revenue Cockpit", icon=":material/space_dashboard:", default=True),
     ],
-    "Demand": [
-        st.Page("pages/marketing_analytics.py", title="Marketing Channel Intelligence", icon=":material/campaign:"),
-        st.Page("pages/customer_intelligence.py", title="Customer & Industry Intelligence", icon=":material/factory:"),
-        st.Page("pages/lead_scoring.py", title="Lead Management & AI Scoring", icon=":material/person_search:"),
+    "Follow the funnel": [
+        st.Page("pages/demand.py", title="1 · Demand", icon=":material/campaign:"),
+        st.Page("pages/leads.py", title="2 · Leads & handoff", icon=":material/rule:"),
+        st.Page("pages/pipeline.py", title="3 · Pipeline", icon=":material/filter_alt:"),
+        st.Page("pages/customers.py", title="4 · Customers & MRO", icon=":material/autorenew:"),
     ],
-    "Revenue engines": [
-        st.Page("pages/sales_funnel.py", title="Sales Funnel & Quotations", icon=":material/filter_alt:"),
-        st.Page("pages/project_oem.py", title="Project / OEM Intelligence", icon=":material/engineering:"),
-        st.Page("pages/mro_intelligence.py", title="MRO & Repeat Purchase", icon=":material/autorenew:"),
-        st.Page("pages/revenue_forecasting.py", title="Forecasting & Financials", icon=":material/query_stats:"),
+    "Decide & act": [
+        st.Page("pages/plan.py", title="5 · Plan", icon=":material/target:"),
+        st.Page("pages/actions.py", title="6 · Act", icon=":material/task_alt:"),
     ],
-    "RevOps execution": [
-        st.Page("pages/revops_governance.py", title="Funnel Governance & SLAs", icon=":material/rule:"),
-        st.Page("pages/revops_cadence.py", title="Operating Cadence", icon=":material/event_repeat:"),
-        st.Page("pages/action_centre.py", title="Action Centre", icon=":material/task_alt:"),
-        st.Page("pages/pipeline_planning.py", title="Pipeline Planning & Deal Risk", icon=":material/target:"),
-        st.Page("pages/feedback_loop.py", title="Marketing ↔ Sales Feedback", icon=":material/sync_alt:"),
-        st.Page("pages/revops_program.py", title="90-Day Roadmap & AI Governance", icon=":material/verified_user:"),
-    ],
-    "Decide": [
-        st.Page("pages/strategy_simulator.py", title="Strategy Simulator", icon=":material/tune:"),
-        st.Page("pages/ai_copilot.py", title="AI Revenue Copilot", icon=":material/smart_toy:"),
-    ],
-    "Admin": [
-        st.Page("pages/data_management.py", title="Data Management & Architecture", icon=":material/database:"),
+    "About": [
+        st.Page("pages/admin.py", title="About, data & governance", icon=":material/database:"),
     ],
 }
 

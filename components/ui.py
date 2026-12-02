@@ -112,3 +112,30 @@ def tags(*kinds):
 
 def empty_state(msg="No records match the current filters. Widen the date range or clear filters in the sidebar."):
     st.info(msg)
+
+
+# ------------------------------------------------------------------ agenda / golden thread
+AGENDA = [
+    ("Cockpit", "pages/overview.py", "Where is revenue leaking, why, who owns the fix – and did it work?"),
+    ("1 · Demand", "pages/demand.py", "Which channels bring enquiries that actually turn into orders?"),
+    ("2 · Leads & handoff", "pages/leads.py", "Do good leads reach Sales fast – and does Sales accept them?"),
+    ("3 · Pipeline", "pages/pipeline.py", "Where do opportunities stall or get lost – and which deals are at risk?"),
+    ("4 · Customers & MRO", "pages/customers.py", "Which existing customers will reorder, lapse or buy more?"),
+    ("5 · Plan", "pages/plan.py", "Can we hit the target – and which levers move it most?"),
+    ("6 · Act", "pages/actions.py", "Who is fixing what, by when – and did it work?"),
+]
+
+
+def agenda(step: int):
+    """Funnel stepper shown on every page so the user always sees where the page sits in the agenda."""
+    chips = []
+    for i, (lab, _, _) in enumerate(AGENDA):
+        on = i == step
+        chips.append(f"<span class='tg-step{' tg-step-on' if on else ''}'>{lab}</span>")
+    st.markdown("<div class='tg-agenda'>" + "<span class='tg-arrow'>→</span>".join(chips) + "</div>"
+                f"<div class='tg-question'>❓ {AGENDA[step][2]}</div>", unsafe_allow_html=True)
+
+
+def page(step: int, title: str, subtitle: str, filters_text: str | None = None):
+    header(title, subtitle, filters_text)
+    agenda(step)
